@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>غرف نوم في الرياض | الأرو الفضي — غرف نوم فاخرة وخزائن ومراتب</title>
-  <meta name="description" content="غرف نوم في الرياض من الأرو الفضي: غرف نوم فاخرة ونفرين، خزائن ودواليب تفصيل، ومراتب. توصيل وتركيب داخل الرياض. زور معرض المصانع أو اطلب عبر واتساب.">
+  <meta name="description" content="غرف نوم في الرياض من الأرو الفضي: غرف نوم فاخرة ونفرين، خزائن ودواليب تفصيل، ومراتب. توصيل وتركيب داخل الرياض. زور معرض المصانع أو <span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span>.">
   <meta name="keywords" content="غرف نوم في الرياض, غرف نوم فاخرة, غرفة نوم نفرين الرياض, خزائن الرياض, دواليب تفصيل, مراتب الرياض, معرض أثاث الرياض, الأرو الفضي, غرف نوم كاملة">
     <script>
   (function(){
@@ -97,7 +97,9 @@
     .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
     .card img{width:100%;height:200px;object-fit:cover;background:#e2e8f0}
     .card .body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
-    .tag{display:inline-block;background:#1f1c14;color:var(--brand2);font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;width:fit-content}
+    .tag{display:inline-block;font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px;width:fit-content;line-height:1.3}
+    html[data-theme="light"] .tag{background:#1a1a1a;color:#fff}
+    html[data-theme="dark"] .tag{background:#d4af37;color:#111}
     .card h3{font-size:1.08rem}
     .price{font-size:1.4rem;font-weight:900;color:var(--brand)}
     .price small{font-size:.85rem;color:var(--muted);font-weight:600}
@@ -220,6 +222,27 @@
     .header-actions{display:flex;align-items:center;gap:10px}
     @media(max-width:640px){.toggle-btn{padding:7px 9px;font-size:.75rem}}
 
+  
+    /* Light mode text visibility fixes */
+    html[data-theme="light"] .card .body,
+    html[data-theme="light"] .card h3,
+    html[data-theme="light"] .card li,
+    html[data-theme="light"] .card p,
+    html[data-theme="light"] .sub,
+    html[data-theme="light"] h2,
+    html[data-theme="light"] h1{color:var(--text)}
+    html[data-theme="light"] .card .body{background:var(--card)}
+    html[data-theme="dark"] .card .body{background:var(--card)}
+    html[data-theme="light"] .card{background:#fff;border-color:var(--line)}
+    html[data-theme="dark"] .card{background:var(--card);border-color:var(--line)}
+
+  
+    html[data-lang="en"] h1[data-en],html[data-lang="en"] h2 span[data-en],html[data-lang="en"] h3 span[data-en],
+    html[data-lang="en"] p span[data-en],html[data-lang="en"] li span[data-en],html[data-lang="en"] .tag span[data-en]{display:inline}
+    html[data-lang="en"] h2 [data-ar],html[data-lang="en"] h3 [data-ar],html[data-lang="en"] li [data-ar],html[data-lang="en"] .tag [data-ar],html[data-lang="en"] p.sub [data-ar]{display:none!important}
+    html[data-lang="ar"] [data-en]{display:none!important}
+    html[data-lang="ar"] [data-ar]{display:inline}
+
   </style>
 </head>
 <body>
@@ -229,11 +252,11 @@
       <span class="item" id="promoText1">عرض خاص للعملاء الجدد — خصم على غرف النوم والخزائن عند الطلب عبر واتساب</span>
       <span class="item">توصيل وتركيب داخل الرياض · دفع عند الاستلام</span>
       <span class="item">أكّد المقاس والموديل عبر واتساب قبل الطلب</span>
-      <span class="item"><a href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6" target="_blank" rel="noopener">اطلب عرض سعر الآن</a></span>
+      <span class="item"><a href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6" target="_blank" rel="noopener"><span data-ar>اطلب عرض سعر</span><span data-en>Get a quote</span> الآن</a></span>
       <span class="item" id="promoText1b">عرض خاص للعملاء الجدد — خصم على غرف النوم والخزائن عند الطلب عبر واتساب</span>
       <span class="item">توصيل وتركيب داخل الرياض · دفع عند الاستلام</span>
       <span class="item">أكّد المقاس والموديل عبر واتساب قبل الطلب</span>
-      <span class="item"><a href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6" target="_blank" rel="noopener">اطلب عرض سعر الآن</a></span>
+      <span class="item"><a href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6" target="_blank" rel="noopener"><span data-ar>اطلب عرض سعر</span><span data-en>Get a quote</span> الآن</a></span>
     </div>
   </div>
 
@@ -279,222 +302,222 @@
       <div class="actions">
         <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">تواصل واتساب الآن</a>
         <a class="btn btn-call" href="#offers">شاهد العروض</a>
-        <a class="btn btn-outline" href="#booking" style="border:1px solid var(--line);background:var(--card);color:var(--brand2);padding:12px 18px;border-radius:12px;font-weight:700">اطلب عرض سعر</a>
+        <a class="btn btn-outline" href="#booking" style="border:1px solid var(--line);background:var(--card);color:var(--brand2);padding:12px 18px;border-radius:12px;font-weight:700"><span data-ar>اطلب عرض سعر</span><span data-en>Get a quote</span></a>
       </div>
     </div>
   </section>
 
   <section id="offers">
     <div class="wrap">
-      <h2>عروض مختارة</h2>
-      <p class="sub">كل عرض بصورة من تشكيلتنا — التفاصيل عبر واتساب</p>
+      <h2><span data-ar>عروض مختارة</span><span data-en>Featured offers</span></h2>
+      <p class="sub"><span data-ar>كل عرض بصورة من تشكيلتنا — التفاصيل عبر واتساب</span><span data-en>Each offer with a photo from our collection — details on WhatsApp</span></p>
       <div class="grid">
         <article class="card">
           <img src="images/product-01.jpg" alt="غرفة نوم نفرين" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">غرف نوم</span>
-            <h3>غرفة نوم نفرين</h3>
+            <span class="tag"><span data-ar>غرف نوم</span><span data-en>Bedrooms</span></span>
+            <h3><span data-ar>غرفة نوم نفرين</span><span data-en>Double bedroom set</span></h3>
             <ul>
-              <li>تشكيلات جاهزة وتفصيل حسب المتاح</li>
-              <li>ألوان ومقاسات متعددة</li>
-              <li>توصيل وتركيب بالرياض</li>
+              <li><span data-ar>تشكيلات جاهزة وتفصيل حسب المتاح</span><span data-en>Ready sets & custom options</span></li>
+              <li><span data-ar>ألوان ومقاسات متعددة</span><span data-en>Multiple colors & sizes</span></li>
+              <li><span data-ar>توصيل وتركيب بالرياض</span><span data-en>Delivery & installation in Riyadh</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%86%D9%81%D8%B1%D9%8A%D9%86%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%86%D9%81%D8%B1%D9%8A%D9%86%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-10.jpg" alt="خزائن ودواليب" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">خزائن</span>
-            <h3>خزائن ودواليب</h3>
+            <span class="tag"><span data-ar>خزائن</span><span data-en>Wardrobes</span></span>
+            <h3><span data-ar>خزائن ودواليب</span><span data-en>Wardrobes & closets</span></h3>
             <ul>
-              <li>دواليب غرف نوم وخزائن عملية</li>
-              <li>مقاسات للشقق والمنازل</li>
-              <li>صور الموديلات عبر واتساب</li>
+              <li><span data-ar>دواليب غرف نوم وخزائن عملية</span><span data-en>Practical bedroom wardrobes</span></li>
+              <li><span data-ar>مقاسات للشقق والمنازل</span><span data-en>Sizes for apartments & homes</span></li>
+              <li><span data-ar>صور الموديلات عبر واتساب</span><span data-en>Model photos via WhatsApp</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AE%D8%B2%D8%A7%D8%A6%D9%86%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AE%D8%B2%D8%A7%D8%A6%D9%86%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-05.jpg" alt="مراتب طبية" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">مراتب</span>
-            <h3>مراتب طبية وفندقية</h3>
+            <span class="tag"><span data-ar>مراتب</span><span data-en>Mattresses</span></span>
+            <h3><span data-ar>مراتب طبية وفندقية</span><span data-en>Medical & hotel mattresses</span></h3>
             <ul>
-              <li>مفرد · نفر ونص · نفرين</li>
-              <li>كثافات حسب احتياجك</li>
-              <li>استشارة سريعة للمقاس</li>
+              <li><span data-ar>مفرد · نفر ونص · نفرين</span><span data-en>Single · Queen · King</span></li>
+              <li><span data-ar>كثافات حسب احتياجك</span><span data-en>Density options as needed</span></li>
+              <li><span data-ar>استشارة سريعة للمقاس</span><span data-en>Quick size consultation</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D9%85%D8%B1%D8%AA%D8%A8%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D9%85%D8%B1%D8%AA%D8%A8%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-06.jpg" alt="غرفة نوم أطفال" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">أطفال</span>
-            <h3>غرفة نوم أطفال</h3>
+            <span class="tag"><span data-ar>أطفال</span><span data-en>Kids</span></span>
+            <h3><span data-ar>غرفة نوم أطفال</span><span data-en>Kids bedroom</span></h3>
             <ul>
-              <li>تصاميم عملية ومناسبة</li>
-              <li>مقاسات لغرف الشقق</li>
-              <li>تنسيق التوصيل والتركيب</li>
+              <li><span data-ar>تصاميم عملية ومناسبة</span><span data-en>Practical suitable designs</span></li>
+              <li><span data-ar>مقاسات لغرف الشقق</span><span data-en>Apartment room sizes</span></li>
+              <li><span data-ar>تنسيق التوصيل والتركيب</span><span data-en>Delivery & install arranged</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%BA%D8%B1%D9%81%D8%A9%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%BA%D8%B1%D9%81%D8%A9%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-16.jpg" alt="غرفة نوم عصرية مع ستائر" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">غرف نوم</span>
-            <h3>غرفة نوم عصرية مع ستائر</h3>
+            <span class="tag"><span data-ar>غرف نوم</span><span data-en>Bedrooms</span></span>
+            <h3><span data-ar>غرفة نوم عصرية مع ستائر</span><span data-en>Modern bedroom with curtains</span></h3>
             <ul>
               <li>غرفة نوم بتصميم أنيق مع ستائر متناسقة ولمسات هادئة.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%B9%D8%B5%D8%B1%D9%8A%D8%A9%20%D9%85%D8%B9%20%D8%B3%D8%AA%D8%A7%D8%A6%D8%B1%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%B9%D8%B5%D8%B1%D9%8A%D8%A9%20%D9%85%D8%B9%20%D8%B3%D8%AA%D8%A7%D8%A6%D8%B1%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-17.jpg" alt="غرفة نوم بتصميم كلاسيكي" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">غرف نوم</span>
+            <span class="tag"><span data-ar>غرف نوم</span><span data-en>Bedrooms</span></span>
             <h3>غرفة نوم بتصميم كلاسيكي</h3>
             <ul>
               <li>غرفة نوم بألوان دافئة وتفاصيل كلاسيكية مريحة.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-18.jpg" alt="طقم كنب للمجلس" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">كنب</span>
+            <span class="tag"><span data-ar>كنب</span><span data-en>Sofas</span></span>
             <h3>طقم كنب للمجلس</h3>
             <ul>
               <li>طقم كنب للمجلس بتنسيق أنيق ومساحة جلوس مريحة.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B7%D9%82%D9%85%20%D9%83%D9%86%D8%A8%20%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B7%D9%82%D9%85%20%D9%83%D9%86%D8%A8%20%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-19.jpg" alt="كنب فاخر للمجلس" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">كنب</span>
+            <span class="tag"><span data-ar>كنب</span><span data-en>Sofas</span></span>
             <h3>كنب فاخر للمجلس</h3>
             <ul>
               <li>كنب فاخر بتصميم عصري يناسب المجالس وغرف المعيشة.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%83%D9%86%D8%A8%20%D9%81%D8%A7%D8%AE%D8%B1%20%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%83%D9%86%D8%A8%20%D9%81%D8%A7%D8%AE%D8%B1%20%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-20.jpg" alt="جلسة كنب عصرية" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">كنب</span>
-            <h3>جلسة كنب عصرية</h3>
+            <span class="tag"><span data-ar>كنب</span><span data-en>Sofas</span></span>
+            <h3><span data-ar>جلسة كنب عصرية</span><span data-en>Modern sofa set</span></h3>
             <ul>
               <li>جلسة كنب بألوان متناسقة وتصميم عملي لاستقبال الضيوف.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AC%D9%84%D8%B3%D8%A9%20%D9%83%D9%86%D8%A8%20%D8%B9%D8%B5%D8%B1%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AC%D9%84%D8%B3%D8%A9%20%D9%83%D9%86%D8%A8%20%D8%B9%D8%B5%D8%B1%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-21.jpg" alt="كنب مودرن بألوان هادئة" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">كنب</span>
-            <h3>كنب مودرن بألوان هادئة</h3>
+            <span class="tag"><span data-ar>كنب</span><span data-en>Sofas</span></span>
+            <h3><span data-ar>كنب مودرن بألوان هادئة</span><span data-en>Modern sofa in calm colors</span></h3>
             <ul>
               <li>كنب مودرن بتدرجات محايدة ولمسات عصرية.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%83%D9%86%D8%A8%20%D9%85%D9%88%D8%AF%D8%B1%D9%86%20%D8%A8%D8%A3%D9%84%D9%88%D8%A7%D9%86%20%D9%87%D8%A7%D8%AF%D8%A6%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%83%D9%86%D8%A8%20%D9%85%D9%88%D8%AF%D8%B1%D9%86%20%D8%A8%D8%A3%D9%84%D9%88%D8%A7%D9%86%20%D9%87%D8%A7%D8%AF%D8%A6%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-22.jpg" alt="كنب لغرفة المعيشة" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">كنب</span>
+            <span class="tag"><span data-ar>كنب</span><span data-en>Sofas</span></span>
             <h3>كنب لغرفة المعيشة</h3>
             <ul>
               <li>كنب مريح لغرفة المعيشة بتنسيق أنيق.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%83%D9%86%D8%A8%20%D9%84%D8%BA%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%83%D9%86%D8%A8%20%D9%84%D8%BA%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-23.jpg" alt="كنب بتصميم بسيط" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">كنب</span>
+            <span class="tag"><span data-ar>كنب</span><span data-en>Sofas</span></span>
             <h3>كنب بتصميم بسيط</h3>
             <ul>
               <li>كنب بتصميم بسيط وألوان هادئة تناسب الديكور العصري.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%83%D9%86%D8%A8%20%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%B3%D9%8A%D8%B7%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%83%D9%86%D8%A8%20%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%B3%D9%8A%D8%B7%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-24.jpg" alt="وحدة تلفاز وخزائن" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">خزائن</span>
+            <span class="tag"><span data-ar>خزائن</span><span data-en>Wardrobes</span></span>
             <h3>وحدة تلفاز وخزائن</h3>
             <ul>
               <li>وحدة تلفاز مع رفوف ومساحات تخزين بتصميم عصري.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%AA%D9%84%D9%81%D8%A7%D8%B2%20%D9%88%D8%AE%D8%B2%D8%A7%D8%A6%D9%86%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%AA%D9%84%D9%81%D8%A7%D8%B2%20%D9%88%D8%AE%D8%B2%D8%A7%D8%A6%D9%86%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-25.jpg" alt="غرفة نوم بتصميم فاخر" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">غرف نوم</span>
-            <h3>غرفة نوم بتصميم فاخر</h3>
+            <span class="tag"><span data-ar>غرف نوم</span><span data-en>Bedrooms</span></span>
+            <h3><span data-ar>غرفة نوم بتصميم فاخر</span><span data-en>Luxury bedroom design</span></h3>
             <ul>
               <li>غرفة نوم فاخرة بتفاصيل ديكورية أنيقة ومظهر مميز.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%81%D8%A7%D8%AE%D8%B1%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%81%D8%A7%D8%AE%D8%B1%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-26.jpg" alt="غرفة نوم بلمسات عصرية" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">غرف نوم</span>
-            <h3>غرفة نوم بلمسات عصرية</h3>
+            <span class="tag"><span data-ar>غرف نوم</span><span data-en>Bedrooms</span></span>
+            <h3><span data-ar>غرفة نوم بلمسات عصرية</span><span data-en>Modern touch bedroom</span></h3>
             <ul>
               <li>غرفة نوم بلمسات عصرية وإضاءة ديكورية جذابة.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D9%84%D9%85%D8%B3%D8%A7%D8%AA%20%D8%B9%D8%B5%D8%B1%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D9%84%D9%85%D8%B3%D8%A7%D8%AA%20%D8%B9%D8%B5%D8%B1%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <img src="images/product-27.jpg" alt="غرفة نوم مع دولاب زجاجي" loading="lazy" width="400" height="200">
           <div class="body">
-            <span class="tag">غرف نوم</span>
+            <span class="tag"><span data-ar>غرف نوم</span><span data-en>Bedrooms</span></span>
             <h3>غرفة نوم مع دولاب زجاجي</h3>
             <ul>
               <li>غرفة نوم عصرية مع دولاب بواجهات زجاجية وتنسيق راقٍ.</li>
-              <li>خيارات وتصاميم حسب المتاح</li>
-              <li>للتفاصيل والمقاسات تواصل معنا</li>
+              <li><span data-ar>خيارات وتصاميم حسب المتاح</span><span data-en>Options based on availability</span></li>
+              <li><span data-ar>للتفاصيل والمقاسات تواصل معنا</span><span data-en>Contact us for details & sizes</span></li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%B9%20%D8%AF%D9%88%D9%84%D8%A7%D8%A8%20%D8%B2%D8%AC%D8%A7%D8%AC%D9%8A%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%B9%20%D8%AF%D9%88%D9%84%D8%A7%D8%A8%20%D8%B2%D8%AC%D8%A7%D8%AC%D9%8A%20-%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
       </div>
@@ -571,7 +594,7 @@
   <section id="branches">
     <div class="wrap">
       <h2><span data-ar>موقع المعرض</span><span data-en>Showroom location</span></h2>
-      <p class="sub">زورنا أو اطلب عبر واتساب — التوصيل والتركيب داخل الرياض</p>
+      <p class="sub">زورنا أو <span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span> — التوصيل والتركيب داخل الرياض</p>
       <div class="branch branch-one">
         <div class="n">1</div>
         <h3>ورشة الأرو الفضي للتجارة</h3>
@@ -717,7 +740,7 @@
 
   <div class="sticky">
     <a class="btn btn-call" href="tel:0536789320"><span data-ar>اتصال</span><span data-en>Call</span></a>
-    <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>واتساب — اطلب الآن</span><span data-en>WhatsApp — Order</span></a>
+    <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar><span data-ar>واتساب — اطلب الآن</span><span data-en>WhatsApp — Order now</span></span><span data-en>WhatsApp — Order</span></a>
   </div>
 
   
