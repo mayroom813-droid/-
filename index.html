@@ -1,12 +1,22 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="dark" data-lang="ar">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>غرف نوم في الرياض | الأرو الفضي — غرف نوم فاخرة وخزائن ومراتب</title>
   <meta name="description" content="غرف نوم في الرياض من الأرو الفضي: غرف نوم فاخرة ونفرين، خزائن ودواليب تفصيل، ومراتب. توصيل وتركيب داخل الرياض. زور معرض المصانع أو اطلب عبر واتساب.">
   <meta name="keywords" content="غرف نوم في الرياض, غرف نوم فاخرة, غرفة نوم نفرين الرياض, خزائن الرياض, دواليب تفصيل, مراتب الرياض, معرض أثاث الرياض, الأرو الفضي, غرف نوم كاملة">
-  <meta name="theme-color" content="#1a1a1a">
+    <script>
+  (function(){
+    var t = localStorage.getItem('aro-theme') || 'dark';
+    var l = localStorage.getItem('aro-lang') || 'ar';
+    document.documentElement.setAttribute('data-theme', t);
+    document.documentElement.setAttribute('data-lang', l);
+    document.documentElement.setAttribute('lang', l === 'en' ? 'en' : 'ar');
+    document.documentElement.setAttribute('dir', l === 'en' ? 'ltr' : 'rtl');
+  })();
+  </script>
+  <meta name="theme-color" content="#0c0c0e">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://ten-orpin-58.vercel.app/">
   <meta property="og:title" content="غرف نوم في الرياض | الأرو الفضي — غرف نوم فاخرة">
@@ -39,7 +49,8 @@
   <link rel="apple-touch-icon" href="images/icon-192.png">
   <link rel="icon" href="images/icon-192.png">
   <style>
-    :root{--brand:#b8860b;--brand2:#1a1a1a;--ok:#16a34a;--bg:#f8f6f1;--card:#fff;--text:#1a1a1a;--muted:#64748b;--line:#e8e4dc;--gold:#d4af37;--r:16px;--sh:0 12px 40px rgba(15,23,42,.08)}
+    :root,html[data-theme="light"]{--brand:#b8860b;--brand2:#1a1a1a;--ok:#16a34a;--bg:#f8f6f1;--card:#ffffff;--text:#1a1a1a;--muted:#64748b;--line:#e8e4dc;--gold:#d4af37;--r:16px;--sh:0 12px 40px rgba(15,23,42,.08)}
+    html[data-theme="dark"]{--brand:#d4af37;--brand2:#e8e4dc;--ok:#22c55e;--bg:#0c0c0e;--card:#16161a;--text:#f3f0e8;--muted:#a1a1aa;--line:#2a2a30;--gold:#d4af37;--r:16px;--sh:0 12px 40px rgba(0,0,0,.45)}
     *{box-sizing:border-box;margin:0;padding:0}
     body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;padding-bottom:96px}
     a{text-decoration:none;color:inherit}
@@ -58,7 +69,7 @@
     header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:38px;z-index:40}
     .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
     .logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--brand2)}
-    .logo img{width:48px;height:48px;object-fit:contain;border-radius:10px;background:#fff;border:1px solid var(--line)}
+    .logo img{width:48px;height:48px;object-fit:contain;border-radius:10px;background:var(--card);border:1px solid var(--line)}
     .nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem;font-weight:600;color:var(--muted)}
     .nav a:hover{color:var(--brand)}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:800;border:none;cursor:pointer}
@@ -86,7 +97,7 @@
     .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
     .card img{width:100%;height:200px;object-fit:cover;background:#e2e8f0}
     .card .body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
-    .tag{display:inline-block;background:#faf6eb;color:var(--brand2);font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;width:fit-content}
+    .tag{display:inline-block;background:#1f1c14;color:var(--brand2);font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;width:fit-content}
     .card h3{font-size:1.08rem}
     .price{font-size:1.4rem;font-weight:900;color:var(--brand)}
     .price small{font-size:.85rem;color:var(--muted);font-weight:600}
@@ -94,13 +105,13 @@
     .card ul li::before{content:"✓ ";color:var(--ok);font-weight:700}
     .card .btn-wa{width:100%;margin-top:6px;padding:11px;font-size:.95rem}
     .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
-    .gallery a{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+    .gallery a{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
     .gallery img{width:100%;height:140px;object-fit:cover;transition:transform .25s}
     .gallery a:hover img{transform:scale(1.04)}
     .branches{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
     .branch{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh)}
-    .branch .n{width:34px;height:34px;border-radius:10px;background:#faf6eb;color:var(--brand2);font-weight:900;display:grid;place-items:center;margin-bottom:8px}
-    .trust{background:#fff;border-block:1px solid var(--line)}
+    .branch .n{width:34px;height:34px;border-radius:10px;background:#1f1c14;color:var(--brand2);font-weight:900;display:grid;place-items:center;margin-bottom:8px}
+    .trust{background:var(--card);border-block:1px solid var(--line)}
     .trust-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
     .trust-item{background:var(--bg);border-radius:12px;padding:16px;text-align:center}
     .trust-item strong{display:block;color:var(--brand2);margin-bottom:4px}
@@ -120,11 +131,11 @@
     .blog-card a{color:var(--brand);font-weight:700;font-size:.92rem}
     .gmaps{background:linear-gradient(135deg,#ecfdf5,#f0fdfa);border:1px solid #99f6e4;border-radius:var(--r);padding:20px;text-align:center}
     .gmaps h3{color:var(--brand2);margin-bottom:8px}
-    .note{background:#fffbeb;border:1px solid #fde68a;color:#92400e;border-radius:12px;padding:12px 14px;font-size:.9rem;margin-top:12px}
+    .note{background:var(--card)beb;border:1px solid #fde68a;color:#92400e;border-radius:12px;padding:12px 14px;font-size:.9rem;margin-top:12px}
     footer{background:#0f172a;color:#94a3b8;padding:28px 0 110px;text-align:center;font-size:.9rem}
     footer strong{color:#fff}
     footer a{color:#5eead4}
-    .sticky{position:fixed;bottom:0;left:0;right:0;z-index:100;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -8px 28px rgba(0,0,0,.08);display:flex;gap:10px;justify-content:center}
+    .sticky{position:fixed;bottom:0;left:0;right:0;z-index:100;background:var(--card);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -8px 28px rgba(0,0,0,.08);display:flex;gap:10px;justify-content:center}
     .sticky .btn{flex:1;max-width:400px}
     .sticky .btn-call{max-width:120px;flex:0 0 auto}
 
@@ -155,19 +166,19 @@
     .faq details p{color:var(--muted);font-size:.95rem}
     .about-box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--sh)}
     .about-box h2{color:var(--brand2);margin-bottom:10px}
-    .menu-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+    .menu-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
     .menu-btn span{display:block;width:18px;height:2px;background:var(--brand2);border-radius:2px}
     .drawer-bg{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:300;opacity:0;visibility:hidden;transition:.25s}
     .drawer-bg.open{opacity:1;visibility:visible}
-    .drawer{position:fixed;top:0;right:0;height:100%;width:min(320px,88vw);background:#fff;z-index:310;transform:translateX(110%);transition:.28s;box-shadow:-8px 0 30px rgba(0,0,0,.12);padding:20px 18px;overflow-y:auto}
+    .drawer{position:fixed;top:0;right:0;height:100%;width:min(320px,88vw);background:var(--card);z-index:310;transform:translateX(110%);transition:.28s;box-shadow:-8px 0 30px rgba(0,0,0,.12);padding:20px 18px;overflow-y:auto}
     .drawer.open{transform:translateX(0)}
     .drawer h3{color:var(--brand2);margin-bottom:12px;font-size:1.1rem}
     .drawer a{display:block;padding:12px 10px;border-radius:10px;color:var(--text);font-weight:600;border-bottom:1px solid var(--line)}
-    .drawer a:hover{background:#faf6eb;color:var(--brand)}
-    .drawer .close{float:left;border:none;background:#f1f5f9;width:36px;height:36px;border-radius:10px;font-size:1.2rem;cursor:pointer}
+    .drawer a:hover{background:#1f1c14;color:var(--brand)}
+    .drawer .close{float:left;border:none;background:var(--bg);width:36px;height:36px;border-radius:10px;font-size:1.2rem;cursor:pointer}
     .form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--sh);max-width:520px;margin:0 auto}
     .form-card label{display:block;font-weight:700;font-size:.9rem;margin:12px 0 6px;color:var(--brand2)}
-    .form-card input,.form-card select,.form-card textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit;background:#f8fafc}
+    .form-card input,.form-card select,.form-card textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit;color:var(--text);background:#f8fafc}
     .form-card textarea{min-height:90px;resize:vertical}
     .form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
     .form-actions .btn{flex:1;min-width:140px}
@@ -179,13 +190,35 @@
     .image-lightbox{position:fixed;inset:0;z-index:9999;background:rgba(2,6,23,.94);display:none;align-items:center;justify-content:center;padding:18px}
     .image-lightbox.open{display:flex}
     .image-lightbox img{max-width:96vw;max-height:88vh;width:auto;height:auto;object-fit:contain;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.45)}
-    .image-lightbox .lightbox-close{position:absolute;top:14px;left:16px;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:#0f172a;font-size:30px;line-height:1;cursor:pointer}
+    .image-lightbox .lightbox-close{position:absolute;top:14px;left:16px;width:46px;height:46px;border:0;border-radius:50%;background:var(--card);color:var(--text);font-size:30px;line-height:1;cursor:pointer}
     .image-lightbox .lightbox-caption{position:absolute;bottom:12px;left:12px;right:12px;color:#fff;text-align:center;font-size:.95rem}
     .videos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:20px}
-    .video-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--sh)}
+    .video-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--sh)}
     .video-card video{display:block;width:100%;aspect-ratio:9/16;max-height:520px;background:#0f172a;object-fit:contain}
     .video-card .video-title{padding:12px 14px;font-weight:800}
     .video-note{font-size:.92rem;color:var(--muted);margin-top:10px}
+
+  
+    /* Theme + lang toggles */
+    .toggles{display:flex;align-items:center;gap:8px}
+    .toggle-btn{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 12px;font-size:.82rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;line-height:1}
+    .toggle-btn:hover{border-color:var(--gold);color:var(--gold)}
+    html[data-theme="dark"] .logo img{background:#111}
+    html[data-theme="light"] .logo img{background:#fff}
+    html[data-theme="dark"] .drawer{background:#121216}
+    html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:#0f0f12;color:var(--text)}
+    html[data-theme="light"] input,html[data-theme="light"] select,html[data-theme="light"] textarea{background:#fff;color:var(--text)}
+    html[data-theme="dark"] footer{background:#0a0a0c}
+    html[data-theme="light"] footer{background:#111}
+    html[data-lang="en"] body{direction:ltr}
+    html[data-lang="en"] .nav,html[data-lang="en"] .toggles{flex-direction:row}
+    [data-en]{display:none}
+    html[data-lang="en"] [data-ar]{display:none !important}
+    html[data-lang="en"] [data-en]{display:inline}
+    html[data-lang="en"] p[data-en],html[data-lang="en"] h1[data-en],html[data-lang="en"] h2[data-en],html[data-lang="en"] h3[data-en],html[data-lang="en"] div[data-en],html[data-lang="en"] span[data-en],html[data-lang="en"] a[data-en],html[data-lang="en"] li[data-en],html[data-lang="en"] label[data-en],html[data-lang="en"] option[data-en],html[data-lang="en"] summary[data-en]{display:block}
+    html[data-lang="en"] span[data-en],html[data-lang="en"] a[data-en]{display:inline}
+    .header-actions{display:flex;align-items:center;gap:10px}
+    @media(max-width:640px){.toggle-btn{padding:7px 9px;font-size:.75rem}}
 
   </style>
 </head>
@@ -204,13 +237,13 @@
     </div>
   </div>
 
-  <div class="topbar"><strong>الأرو الفضي</strong> — غرف نوم · خزائن · مراتب — توصيل وتركيب — الدفع عند الاستلام</div>
+  <div class="topbar"><span data-ar><strong>الأرو الفضي</strong> — غرف نوم · خزائن · مراتب — توصيل وتركيب — الدفع عند الاستلام</span><span data-en><strong>Al-Aro Al-Fiddi</strong> — Bedrooms · Wardrobes · Mattresses — Delivery & installation</span></div>
 
   <header>
     <div class="wrap head">
       <a class="logo" href="/">
         <img src="images/logo.jpg" alt="شعار الأرو الفضي" width="48" height="48">
-        <span>الأرو الفضي</span>
+        <span data-ar>الأرو الفضي</span><span data-en>Al-Aro Al-Fiddi</span>
       </a>
       <nav class="nav" aria-label="القائمة">
         <a href="#offers">العروض</a>
@@ -220,6 +253,10 @@
       </nav>
       <div style="display:flex;align-items:center;gap:8px">
         <a class="btn btn-wa" style="padding:10px 14px;font-size:.9rem" href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">واتساب</a>
+        <div class="toggles" aria-label="Controls">
+          <button type="button" class="toggle-btn" id="themeToggle" title="Theme">🌙 <span data-ar>ليلي</span><span data-en>Dark</span></button>
+          <button type="button" class="toggle-btn" id="langToggle" title="Language">🌐 AR</button>
+        </div>
         <button type="button" class="menu-btn" id="menuBtn" aria-label="القائمة"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -242,7 +279,7 @@
       <div class="actions">
         <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">تواصل واتساب الآن</a>
         <a class="btn btn-call" href="#offers">شاهد العروض</a>
-        <a class="btn btn-outline" href="#booking" style="border:1px solid var(--line);background:#fff;color:var(--brand2);padding:12px 18px;border-radius:12px;font-weight:700">اطلب عرض سعر</a>
+        <a class="btn btn-outline" href="#booking" style="border:1px solid var(--line);background:var(--card);color:var(--brand2);padding:12px 18px;border-radius:12px;font-weight:700">اطلب عرض سعر</a>
       </div>
     </div>
   </section>
@@ -478,9 +515,9 @@
         </div>
       </div>
     </section>
-<section id="gallery" style="background:#fff;border-block:1px solid var(--line)">
+<section id="gallery" style="background:var(--card);border-block:1px solid var(--line)">
     <div class="wrap">
-      <h2>معرض الصور</h2>
+      <h2><span data-ar>معرض الصور</span><span data-en>Gallery</span></h2>
       <p class="sub">من تشكيلتنا — غرف نوم وخزائن ومساحات تخزين</p>
       <div class="gallery">
         <a href="images/product-01.jpg"><img src="images/product-01.jpg" alt="منتج 1" loading="lazy"></a>
@@ -500,7 +537,7 @@
   </section>
 
   
-  <section id="booking" style="background:#fff;border-block:1px solid var(--line)">
+  <section id="booking" style="background:var(--card);border-block:1px solid var(--line)">
     <div class="wrap">
       <h2>اطلب معاينة أو عرض سعر</h2>
       <p class="sub">عبّئ البيانات واضغط واتساب — يصلك الرد مباشرة على نفس الرقم</p>
@@ -525,7 +562,7 @@
         <textarea id="bf-notes" name="notes" placeholder="مثال: غرفة نفرين حي المصانع — المقاس تقريباً..."></textarea>
         <div class="form-actions">
           <button type="submit" class="btn btn-wa">إرسال عبر واتساب</button>
-          <a class="btn btn-call" href="tel:0536789320">اتصال</a>
+          <a class="btn btn-call" href="tel:0536789320"><span data-ar>اتصال</span><span data-en>Call</span></a>
         </div>
       </form>
     </div>
@@ -533,7 +570,7 @@
 
   <section id="branches">
     <div class="wrap">
-      <h2>موقع المعرض</h2>
+      <h2><span data-ar>موقع المعرض</span><span data-en>Showroom location</span></h2>
       <p class="sub">زورنا أو اطلب عبر واتساب — التوصيل والتركيب داخل الرياض</p>
       <div class="branch branch-one">
         <div class="n">1</div>
@@ -547,7 +584,7 @@
 
   <section class="trust" id="trust">
     <div class="wrap">
-      <h2>لماذا الأرو الفضي؟</h2>
+      <h2><span data-ar>لماذا الأرو الفضي؟</span><span data-en>Why Al-Aro Al-Fiddi?</span></h2>
       <p class="sub">توثيق ومتجر واضح للعميل قبل الشراء</p>
       <div class="trust-grid">
         <div class="trust-item"><strong>شركة موثّقة</strong>ورشة الأرو الفضي للتجارة</div>
@@ -656,7 +693,7 @@
     </div>
   </section>
 
-  <section id="blog-teaser" style="background:#fff;border-block:1px solid var(--line)">
+  <section id="blog-teaser" style="background:var(--card);border-block:1px solid var(--line)">
     <div class="wrap" style="text-align:center">
       <h2>نصائح قبل الشراء</h2>
       <p class="sub">مقالات عن غرف النوم والخزائن والمراتب</p>
@@ -669,18 +706,18 @@
       <p><strong>الأرو الفضي</strong></p>
       <p style="margin-top:6px">غرف نوم · خزائن · مراتب — الرياض</p>
       <p style="margin-top:6px">ورشة الأرو الفضي للتجارة — 7025932372</p>
-      <p style="margin-top:8px"><a href="https://wa.me/966536789320" target="_blank" rel="noopener">واتساب 0536789320</a> · <a href="tel:0536789320">اتصال</a></p>
+      <p style="margin-top:8px"><a href="https://wa.me/966536789320" target="_blank" rel="noopener">واتساب 0536789320</a> · <a href="tel:0536789320"><span data-ar>اتصال</span><span data-en>Call</span></a></p>
       <nav class="social-links" aria-label="حسابات الأرو الفضي الرسمية" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px">
-        <a href="https://www.instagram.com/my.room.ksa/" target="_blank" rel="noopener noreferrer" aria-label="حساب الأرو الفضي على إنستجرام" style="display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--brand2);font-weight:700">إنستجرام ↗</a>
-        <a href="https://www.tiktok.com/@my.room.ksa" target="_blank" rel="noopener noreferrer" aria-label="حساب الأرو الفضي على تيك توك" style="display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--brand2);font-weight:700">تيك توك ↗</a>
+        <a href="https://www.instagram.com/my.room.ksa/" target="_blank" rel="noopener noreferrer" aria-label="حساب الأرو الفضي على إنستجرام" style="display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--brand2);font-weight:700">إنستجرام ↗</a>
+        <a href="https://www.tiktok.com/@my.room.ksa" target="_blank" rel="noopener noreferrer" aria-label="حساب الأرو الفضي على تيك توك" style="display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--brand2);font-weight:700">تيك توك ↗</a>
       </nav>
       
     </div>
   </footer>
 
   <div class="sticky">
-    <a class="btn btn-call" href="tel:0536789320">اتصال</a>
-    <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener">واتساب — اطلب الآن</a>
+    <a class="btn btn-call" href="tel:0536789320"><span data-ar>اتصال</span><span data-en>Call</span></a>
+    <a class="btn btn-wa" href="https://wa.me/966536789320?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B1%D9%88%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A" target="_blank" rel="noopener"><span data-ar>واتساب — اطلب الآن</span><span data-en>WhatsApp — Order</span></a>
   </div>
 
   
@@ -692,7 +729,7 @@
     <a href="#offers" class="drawer-link">العروض</a>
     <a href="#gallery" class="drawer-link">المعرض</a>
     <a href="#booking" class="drawer-link">نموذج الحجز</a>
-    <a href="#branches" class="drawer-link">موقع المعرض</a>
+    <a href="#branches" class="drawer-link"><span data-ar>موقع المعرض</span><span data-en>Showroom location</span></a>
     <a href="#reviews" class="drawer-link">آراء العملاء</a>
     <a href="#about" class="drawer-link">من نحن</a>
     <a href="#faq" class="drawer-link">أسئلة شائعة</a>
@@ -796,5 +833,54 @@
     <img src="" alt="">
     <div class="lightbox-caption"></div>
   </div>
+
+  <script>
+  (function(){
+    var root = document.documentElement;
+    var savedTheme = localStorage.getItem('aro-theme') || 'dark';
+    var savedLang = localStorage.getItem('aro-lang') || 'ar';
+    function applyTheme(th){
+      root.setAttribute('data-theme', th);
+      localStorage.setItem('aro-theme', th);
+      var btn = document.getElementById('themeToggle');
+      if(btn){
+        if(th === 'dark'){
+          btn.innerHTML = '☀️ <span data-ar>نهاري</span><span data-en>Light</span>';
+        } else {
+          btn.innerHTML = '🌙 <span data-ar>ليلي</span><span data-en>Dark</span>';
+        }
+      }
+    }
+    function applyLang(lang){
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang === 'en' ? 'en' : 'ar');
+      root.setAttribute('dir', lang === 'en' ? 'ltr' : 'rtl');
+      localStorage.setItem('aro-lang', lang);
+      var btn = document.getElementById('langToggle');
+      if(btn){ btn.textContent = lang === 'en' ? '🌐 AR' : '🌐 EN'; }
+    }
+    applyTheme(savedTheme);
+    applyLang(savedLang);
+    document.addEventListener('DOMContentLoaded', function(){
+      applyTheme(localStorage.getItem('aro-theme') || 'dark');
+      applyLang(localStorage.getItem('aro-lang') || 'ar');
+      var thBtn = document.getElementById('themeToggle');
+      var langBtn = document.getElementById('langToggle');
+      if(thBtn){
+        thBtn.addEventListener('click', function(){
+          var cur = root.getAttribute('data-theme') || 'dark';
+          applyTheme(cur === 'dark' ? 'light' : 'dark');
+        });
+      }
+      if(langBtn){
+        langBtn.addEventListener('click', function(){
+          var cur = root.getAttribute('data-lang') || 'ar';
+          applyLang(cur === 'ar' ? 'en' : 'ar');
+        });
+      }
+    });
+  })();
+  </script>
+
 </body>
 </html>
