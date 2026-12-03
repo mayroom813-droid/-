@@ -1,13 +1,13 @@
 {
   "id": "/",
-  "name": "ورشة الأرو الفضي للتجارة | غرف نوم وخزائن",
-  "short_name": "الأرو الفضي",
-  "description": "ورشة الأرو الفضي للتجارة — غرف نوم وخزائن ومراتب في الرياض · شارع ماردان، المصانع",
+  "name": "ماي روم | غرف نوم وخزائن ومراتب",
+  "short_name": "ماي روم",
+  "description": "غرف نوم وخزائن ودواليب ومراتب في الرياض مع خدمة التوصيل والتركيب.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#0c0c0e",
-  "theme_color": "#0c0c0e",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f766e",
   "lang": "ar",
   "dir": "rtl",
   "icons": [
