@@ -1,8 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>/</loc><priority>1</priority></url>
-<url><loc>/blog/</loc><priority>0.8</priority></url>
-<url><loc>/blog/choose-bedroom.html</loc><priority>0.7</priority></url>
-<url><loc>/blog/wardrobe-guide.html</loc><priority>0.7</priority></url>
-<url><loc>/blog/mattress-guide.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/</loc><priority>1</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/</loc><priority>0.9</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/luxury-bedrooms-riyadh.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/double-bedroom-size-guide.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/custom-wardrobes-riyadh.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/medical-vs-hotel-mattress.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/kids-bedroom-ideas.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/modern-sofa-sets.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/master-bedroom-layout.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/sliding-vs-hinged-wardrobe.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/bedroom-colors-saudi.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/new-home-bedroom-checklist.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/high-density-mattress.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/small-bedroom-3x3.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/classic-modern-bedrooms.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/mattress-care-tips.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/corner-wardrobes.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/rental-apartment-furniture.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/bedrooms-khamis-mushait.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/bedrooms-sharurah.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/mdf-vs-wood-bedrooms.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/bedroom-lighting-ideas.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/wardrobe-buying-checklist.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/beige-grey-bedrooms.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/when-replace-mattress.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/bedroom-rug-styling.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/hotel-style-bedrooms.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/online-bedroom-buying-mistakes.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/youth-bedroom-ideas.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/fabric-care-sofa-bed.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/installation-tips-furniture.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/showroom-visit-guide.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/storage-bed-ideas.html</loc><priority>0.7</priority></url>
+  <url><loc>https://may-room.vercel.app/blog/registered-trademark-matters.html</loc><priority>0.7</priority></url>
 </urlset>
