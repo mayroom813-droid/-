@@ -1,423 +1,375 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl" data-theme="light" data-lang="ar">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>ماي روم | My Room — غرف نوم وخزائن ومراتب</title>
-  <meta name="description" content="ماي روم — شركة الغرفة الفاخرة للأثاث. غرف نوم، خزائن، مراتب وكنب في الرياض وخميس مشيط وشرورة. علامة تجارية مسجّلة. توصيل وتركيب.">
-  <meta name="theme-color" content="#0f172a">
-  <meta property="og:title" content="ماي روم | My Room — غرف نوم فاخرة">
-  <meta property="og:description" content="غرف نوم · خزائن · مراتب — الرياض · خميس مشيط · شرورة">
-  <meta property="og:image" content="images/logo.jpg">
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="images/icon-192.png">
-  <link rel="apple-touch-icon" href="images/icon-192.png">
-  <script>
-  (function(){
-    var t=localStorage.getItem('mr-theme')||'light';
-    var l=localStorage.getItem('mr-lang')||'ar';
-    document.documentElement.setAttribute('data-theme',t);
-    document.documentElement.setAttribute('data-lang',l);
-    document.documentElement.setAttribute('lang',l==='en'?'en':'ar');
-    document.documentElement.setAttribute('dir',l==='en'?'ltr':'rtl');
-  })();
-  </script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FurnitureStore","name":"ماي روم My Room","url":"/","telephone":"+966558660352","email":"mayroom813@gmail.com","address":{"@type":"PostalAddress","streetAddress":"حي السلام - أحمد ابن حنبل","addressLocality":"الرياض","addressCountry":"SA"},"brand":{"@type":"Brand","name":"My Room"},"parentOrganization":{"@type":"Organization","name":"شركة الغرفة الفاخرة للأثاث"}}
-  </script>
-  <style>
-    :root,html[data-theme="light"]{--brand:#0f766e;--brand2:#0a5c56;--gold:#d97706;--bg:#f1f5f9;--card:#fff;--text:#0f172a;--muted:#64748b;--line:#e2e8f0;--sh:0 12px 40px rgba(15,23,42,.08);--r:16px}
-    html[data-theme="dark"]{--brand:#2dd4bf;--brand2:#e2e8f0;--gold:#fbbf24;--bg:#0b1220;--card:#111827;--text:#f1f5f9;--muted:#94a3b8;--line:#1f2937;--sh:0 12px 40px rgba(0,0,0,.45)}
-    *{box-sizing:border-box;margin:0;padding:0}
-    body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;padding-bottom:100px}
-    a{text-decoration:none;color:inherit}
-    img{max-width:100%;display:block}
-    .wrap{width:min(1100px,94%);margin:0 auto}
-    .promo-bar{position:sticky;top:0;z-index:60;background:linear-gradient(90deg,#0f766e,#0d9488,#115e59);color:#fff;height:38px;overflow:hidden;display:flex;align-items:center;font-size:.88rem;font-weight:600}
-    html[data-theme="dark"] .promo-bar{background:linear-gradient(90deg,#134e4a,#0f766e,#042f2e)}
-    .promo-bar .track{display:flex;white-space:nowrap;animation:marq 28s linear infinite}
-    .promo-bar .item{padding:0 2.2rem}
-    @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-    header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:38px;z-index:50}
-    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;flex-wrap:wrap}
-    .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem}
-    .logo img{width:48px;height:48px;object-fit:contain;border-radius:10px;background:#fff;border:1px solid var(--line)}
-    html[data-theme="dark"] .logo img{background:#0b1220}
-    .header-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-    .toggle-btn{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 12px;font-size:.8rem;font-weight:700;cursor:pointer}
-    .toggle-btn:hover{border-color:var(--brand);color:var(--brand)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 16px;border-radius:12px;font-weight:700;border:0;cursor:pointer;font-size:.92rem}
-    .btn-wa{background:#25d366;color:#fff}
-    .btn-call{background:var(--gold);color:#111}
-    .btn-outline{background:transparent;border:1px solid var(--line);color:var(--text)}
-    .menu-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
-    .menu-btn span{display:block;width:18px;height:2px;background:var(--brand2);border-radius:2px}
-    .hero{position:relative;border-radius:0 0 24px 24px;overflow:hidden;background:#0f172a;color:#fff}
-    .hero-bg{width:100%;aspect-ratio:16/9;max-height:420px;background:url(images/work-01.jpg) center/cover no-repeat;opacity:.85}
-    .hero-content{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
-    .hero h1{font-size:clamp(1.4rem,4vw,2.1rem);margin-bottom:8px}
-    .hero p{opacity:.95;max-width:560px}
-    .hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-    section{padding:36px 0}
-    h2{font-size:clamp(1.25rem,3vw,1.7rem);margin-bottom:8px;color:var(--brand2)}
-    .sub{color:var(--muted);margin-bottom:18px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
-    .card img{width:100%;height:200px;object-fit:cover}
-    .card .body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
-    .tag{display:inline-block;font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px;width:fit-content}
-    html[data-theme="light"] .tag{background:#0f172a;color:#fff}
-    html[data-theme="dark"] .tag{background:var(--gold);color:#111}
-    .card ul{list-style:none;color:var(--muted);font-size:.9rem}
-    .card ul li::before{content:"✓ ";color:var(--brand);font-weight:700}
-    .card .btn{margin-top:auto}
-    .g-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-    .g-item{border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1;background:var(--card)}
-    .g-item img{width:100%;height:100%;object-fit:cover}
-    .branches{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-    .branch{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh)}
-    .branch h3{font-size:1.05rem;margin-bottom:6px;color:var(--brand2)}
-    .branch a{color:var(--brand);font-weight:700;display:inline-block;margin-top:8px}
-    .trust{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-    .trust-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
-    .trust-item strong{display:block;margin-bottom:4px}
-    .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
-    .faq summary{font-weight:700;cursor:pointer;color:var(--brand2)}
-    .form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;max-width:520px;margin:0 auto;box-shadow:var(--sh)}
-    .form-card label{display:block;font-weight:700;font-size:.9rem;margin:12px 0 6px}
-    .form-card input,.form-card select,.form-card textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit;background:var(--bg);color:var(--text)}
-    footer{background:#0f172a;color:#cbd5e1;padding:28px 0 110px;margin-top:20px}
-    footer a{color:#5eead4}
-    .sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:70;display:flex;gap:8px;padding:10px 12px;background:rgba(15,23,42,.92);backdrop-filter:blur(8px)}
-    .sticky-cta .btn{flex:1}
-    .drawer{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:80;display:none}
-    .drawer.open{display:block}
-    .drawer-panel{position:absolute;top:0;bottom:0;width:min(320px,88%);background:var(--card);padding:20px;overflow:auto}
-    html[dir="rtl"] .drawer-panel{right:0}
-    html[dir="ltr"] .drawer-panel{left:0}
-    .drawer a{display:block;padding:12px;border-radius:10px;font-weight:600}
-    .drawer a:hover{background:var(--bg);color:var(--brand)}
-    [data-en]{display:none!important}
-    html[data-lang="en"] [data-ar]{display:none!important}
-    html[data-lang="en"] [data-en]{display:inline!important}
-    html[data-lang="en"] p[data-en],html[data-lang="en"] h1[data-en],html[data-lang="en"] h2[data-en],html[data-lang="en"] h3[data-en],html[data-lang="en"] div[data-en],html[data-lang="en"] li[data-en],html[data-lang="en"] summary[data-en]{display:block!important}
-    html[data-lang="ar"] [data-ar]{display:inline}
-    @media(max-width:640px){.hero-bg{max-height:320px}.card img{height:180px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ماي روم | My Room — غرف نوم فاخرة وخزائن ومراتب في الرياض وخميس مشيط وشرورة</title>
+<meta name="description" content="ماي روم — شركة الغرفة الفاخرة للأثاث. علامة تجارية مسجّلة. غرف نوم فاخرة، خزائن تفصيل، مراتب طبية وفندقية وكنب. فروع: الرياض النسيم، خميس مشيط، شرورة. توصيل وتركيب. واتساب 0558660352">
+<meta name="keywords" content="ماي روم, My Room, غرف نوم الرياض, غرف نوم فاخرة, خزائن الرياض, دواليب تفصيل, مراتب طبية, مراتب فندقية, كنب مودرن, أثاث الرياض, غرف نوم خميس مشيط, غرف نوم شرورة, شركة الغرفة الفاخرة للأثاث">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ماي روم | غرف نوم فاخرة — الرياض وخميس مشيط وشرورة">
+<meta property="og:description" content="علامة تجارية مسجّلة · غرف نوم · خزائن · مراتب · كنب — توصيل وتركيب">
+<meta property="og:image" content="images/banner.jpg">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="images/icon-192.png">
+<link rel="apple-touch-icon" href="images/icon-192.png">
+<script>(function(){var t=localStorage.getItem('mr-theme')||'light';var l=localStorage.getItem('mr-lang')||'ar';document.documentElement.setAttribute('data-theme',t);document.documentElement.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l==='en'?'en':'ar');document.documentElement.setAttribute('dir',l==='en'?'ltr':'rtl');})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FurnitureStore","name":"ماي روم My Room","alternateName":"شركة الغرفة الفاخرة للأثاث","url":"/","telephone":"+966558660352","email":"mayroom813@gmail.com","image":"images/banner.jpg","address":{"@type":"PostalAddress","streetAddress":"حي السلام - أحمد ابن حنبل","addressLocality":"الرياض","addressCountry":"SA"},"areaServed":["Riyadh","Khamis Mushait","Sharurah"],"sameAs":["https://www.instagram.com/may_room1/","https://www.tiktok.com/@may.room6"]}</script>
+<style>
+:root,html[data-theme="light"]{--brand:#0f766e;--brand2:#0a5c56;--gold:#d97706;--bg:#f1f5f9;--card:#fff;--text:#0f172a;--muted:#64748b;--line:#e2e8f0;--sh:0 12px 40px rgba(15,23,42,.08);--r:16px}
+html[data-theme="dark"]{--brand:#2dd4bf;--brand2:#e2e8f0;--gold:#fbbf24;--bg:#0b1220;--card:#111827;--text:#f1f5f9;--muted:#94a3b8;--line:#1f2937;--sh:0 12px 40px rgba(0,0,0,.45)}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.75;padding-bottom:100px}
+a{text-decoration:none;color:inherit}img{max-width:100%;display:block}.wrap{width:min(1100px,94%);margin:0 auto}
+.promo-bar{position:sticky;top:0;z-index:60;background:linear-gradient(90deg,#0f766e,#0d9488,#115e59);color:#fff;height:38px;overflow:hidden;display:flex;align-items:center;font-size:.88rem;font-weight:600}
+html[data-theme="dark"] .promo-bar{background:linear-gradient(90deg,#134e4a,#0f766e,#042f2e)}
+.promo-bar .track{display:flex;white-space:nowrap;animation:marq 28s linear infinite}.promo-bar .item{padding:0 2.2rem}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:38px;z-index:50}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800}.logo img{width:48px;height:48px;object-fit:contain;border-radius:10px;background:#fff;border:1px solid var(--line)}
+html[data-theme="dark"] .logo img{background:#0b1220}
+.header-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.toggle-btn{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 12px;font-size:.8rem;font-weight:700;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 16px;border-radius:12px;font-weight:700;border:0;cursor:pointer;font-size:.92rem}
+.btn-wa{background:#25d366;color:#fff}.btn-call{background:var(--gold);color:#111}
+.btn-outline{background:transparent;border:1px solid var(--line);color:var(--text)}
+.menu-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--brand2);border-radius:2px}
+.hero{position:relative;overflow:hidden;background:#0f172a;color:#fff}
+.hero-bg{width:100%;aspect-ratio:16/8;max-height:460px;object-fit:cover;display:block;opacity:.92}
+.hero-content{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 0;background:linear-gradient(transparent 30%,rgba(0,0,0,.78))}
+.hero h1{font-size:clamp(1.45rem,4.2vw,2.25rem);margin-bottom:8px}.hero p{opacity:.95;max-width:640px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+section{padding:40px 0}h2{font-size:clamp(1.3rem,3vw,1.75rem);margin-bottom:8px;color:var(--brand2)}.sub{color:var(--muted);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
+.card img{width:100%;height:200px;object-fit:cover;cursor:zoom-in}.card .body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px;width:fit-content}
+html[data-theme="light"] .tag{background:#0f172a;color:#fff}html[data-theme="dark"] .tag{background:var(--gold);color:#111}
+.card ul{list-style:none;color:var(--muted);font-size:.9rem}.card ul li::before{content:"✓ ";color:var(--brand);font-weight:700}.card .btn{margin-top:auto}
+.g-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.g-item{border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1;background:var(--card);cursor:zoom-in}
+.g-item img{width:100%;height:100%;object-fit:cover}
+.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.video-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--sh)}
+.video-card video{width:100%;aspect-ratio:9/16;max-height:480px;background:#0f172a;object-fit:contain}
+.video-card p{padding:10px 12px;font-size:.9rem;color:var(--muted)}
+.branches{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.branch{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh)}
+.branch h3{font-size:1.05rem;margin-bottom:6px;color:var(--brand2)}.branch a.map{color:var(--brand);font-weight:700;display:inline-block;margin-top:8px}
+.trust{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.trust-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.blog-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh)}.blog-card a{color:var(--brand);font-weight:700}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.faq summary{font-weight:700;cursor:pointer;color:var(--brand2)}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;max-width:520px;margin:0 auto;box-shadow:var(--sh)}
+.form-card label{display:block;font-weight:700;font-size:.9rem;margin:12px 0 6px}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit;background:var(--bg);color:var(--text)}
+footer{background:#0f172a;color:#cbd5e1;padding:28px 0 110px;margin-top:20px}footer a{color:#5eead4}
+.sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:70;display:flex;gap:8px;padding:10px 12px;background:rgba(15,23,42,.92);backdrop-filter:blur(8px)}.sticky-cta .btn{flex:1}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:80;display:none}.drawer.open{display:block}
+.drawer-panel{position:absolute;top:0;bottom:0;width:min(320px,88%);background:var(--card);padding:20px;overflow:auto}
+html[dir="rtl"] .drawer-panel{right:0}html[dir="ltr"] .drawer-panel{left:0}
+.drawer a{display:block;padding:12px;border-radius:10px;font-weight:600}.drawer a:hover{background:var(--bg);color:var(--brand)}
+.lightbox{position:fixed;inset:0;z-index:9999;background:rgba(2,6,23,.94);display:none;align-items:center;justify-content:center;padding:18px}
+.lightbox.open{display:flex}.lightbox img{max-width:min(960px,100%);max-height:90vh;border-radius:12px;object-fit:contain}
+.lightbox .close{position:absolute;top:14px;left:16px;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:#0f172a;font-size:28px;cursor:pointer}
+[data-en]{display:none!important}html[data-lang="en"] [data-ar]{display:none!important}html[data-lang="en"] [data-en]{display:inline!important}
+html[data-lang="en"] p[data-en],html[data-lang="en"] h1[data-en],html[data-lang="en"] h2[data-en],html[data-lang="en"] h3[data-en],html[data-lang="en"] div[data-en],html[data-lang="en"] li[data-en],html[data-lang="en"] summary[data-en]{display:block!important}
+@media(max-width:640px){.hero-bg{max-height:320px}.card img{height:180px}}
+</style>
 </head>
 <body>
-  <div class="promo-bar" id="promoBar"><div class="track" id="promoTrack"></div></div>
+<div class="promo-bar"><div class="track" id="promoTrack"></div></div>
+<header><div class="wrap header-inner">
+<a class="logo" href="/"><img src="images/logo.jpg" alt="ماي روم My Room" width="48" height="48"><span data-ar>ماي روم</span><span data-en>My Room</span></a>
+<div class="header-actions">
+<a class="btn btn-wa" href="https://wa.me/966558660352" target="_blank" rel="noopener" style="padding:9px 14px">واتساب</a>
+<button type="button" class="toggle-btn" id="themeToggle">🌙 <span data-ar>ليلي</span><span data-en>Dark</span></button>
+<button type="button" class="toggle-btn" id="langToggle">🌐 EN</button>
+<button type="button" class="menu-btn" id="menuBtn" aria-label="menu"><span></span><span></span><span></span></button>
+</div></div></header>
+<section class="hero">
+<img class="hero-bg" src="images/banner.jpg" alt="ماي روم — غرف نوم فاخرة في الرياض" width="1200" height="600">
+<div class="hero-content"><div class="wrap">
+<h1><span data-ar>ماي روم — غرف نوم فاخرة بذوق يليق ببيتك</span><span data-en>My Room — Luxury bedrooms for your home</span></h1>
+<p data-ar>شركة الغرفة الفاخرة للأثاث · علامة تجارية مسجّلة · غرف نوم · خزائن تفصيل · مراتب · كنب — فروع في الرياض وخميس مشيط وشرورة</p>
+<p data-en>Al-Ghurfa Al-Fakhira Furniture · Registered trademark · Bedrooms · Custom wardrobes · Mattresses · Sofas — Riyadh, Khamis Mushait & Sharurah</p>
+<div class="actions">
+<a class="btn btn-wa" href="https://wa.me/966558660352?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D9%85%D8%A7%D9%8A%20%D8%B1%D9%88%D9%85" target="_blank" rel="noopener"><span data-ar>واتساب الرياض</span><span data-en>WhatsApp Riyadh</span></a>
+<a class="btn btn-call" href="tel:0558660352"><span data-ar>اتصال</span><span data-en>Call</span></a>
+<a class="btn btn-outline" href="#gallery" style="color:#fff;border-color:rgba(255,255,255,.45)"><span data-ar>معرض الصور</span><span data-en>Gallery</span></a>
+</div></div></div>
+</section>
 
-  <header>
-    <div class="wrap header-inner">
-      <a class="logo" href="/">
-        <img src="images/logo.jpg" alt="ماي روم My Room" width="48" height="48">
-        <span data-ar>ماي روم</span><span data-en>My Room</span>
-      </a>
-      <div class="header-actions">
-        <a class="btn btn-wa" href="https://wa.me/966558660352" target="_blank" rel="noopener" style="padding:9px 14px">واتساب</a>
-        <button type="button" class="toggle-btn" id="themeToggle">🌙 <span data-ar>ليلي</span><span data-en>Dark</span></button>
-        <button type="button" class="toggle-btn" id="langToggle">🌐 EN</button>
-        <button type="button" class="menu-btn" id="menuBtn" aria-label="menu"><span></span><span></span><span></span></button>
-      </div>
-    </div>
-  </header>
-
-  <section class="hero">
-    <div class="hero-bg" role="img" aria-label="ماي روم"></div>
-    <div class="hero-content wrap">
-      <h1><span data-ar>ماي روم — غرف نوم فاخرة</span><span data-en>My Room — Luxury Bedrooms</span></h1>
-      <p data-ar>شركة الغرفة الفاخرة للأثاث · علامة تجارية مسجّلة · غرف نوم · خزائن · مراتب · كنب — توصيل وتركيب</p>
-      <p data-en>Al-Ghurfa Al-Fakhira Furniture Co. · Registered trademark · Bedrooms · Wardrobes · Mattresses · Sofas — Delivery & installation</p>
-      <div class="actions">
-        <a class="btn btn-wa" href="https://wa.me/966558660352?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D9%85%D8%A7%D9%8A%20%D8%B1%D9%88%D9%85" target="_blank" rel="noopener"><span data-ar>واتساب الرياض</span><span data-en>WhatsApp Riyadh</span></a>
-        <a class="btn btn-call" href="tel:0558660352"><span data-ar>اتصال</span><span data-en>Call</span></a>
-        <a class="btn btn-outline" href="#branches" style="color:#fff;border-color:rgba(255,255,255,.4)"><span data-ar>فروعنا</span><span data-en>Branches</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap" id="offers">
-    <h2><span data-ar>عروض مختارة</span><span data-en>Featured offers</span></h2>
-    <p class="sub"><span data-ar>كل عرض بصورة من تشكيلتنا — التفاصيل عبر واتساب</span><span data-en>Each offer with a photo — details on WhatsApp</span></p>
-    <div class="grid">
+<section class="wrap" id="offers">
+<h2><span data-ar>عروض وتشكيلات مختارة</span><span data-en>Featured collections</span></h2>
+<p class="sub"><span data-ar>اختيارات من غرف النوم والخزائن والمراتب — اطلب التفاصيل عبر واتساب</span><span data-en>Bedrooms, wardrobes & mattresses — details on WhatsApp</span></p>
+<div class="grid">
         <article class="card">
-          <img src="images/product-01.jpg" alt="غرفة نوم نفرين" loading="lazy" width="400" height="220">
+          <img src="images/product-01.jpg" alt="غرفة نوم نفرين فاخرة — ماي روم" loading="lazy" width="400" height="220" class="zoomable" data-full="images/product-01.jpg">
           <div class="body">
             <span class="tag"><span data-ar>غرف نوم</span><span data-en>Bedrooms</span></span>
-            <h3><span data-ar>غرفة نوم نفرين</span><span data-en>Double bedroom set</span></h3>
-            <ul><li><span data-ar>تشكيلات جاهزة وتفصيل</span><span data-en>Ready & custom sets</span></li><li><span data-ar>ألوان ومقاسات متعددة</span><span data-en>Multiple colors & sizes</span></li><li><span data-ar>توصيل وتركيب</span><span data-en>Delivery & installation</span></li></ul>
-            <a class="btn btn-wa" href="https://wa.me/966558660352?text=غرفة نوم نفرين%20-%20ماي%20روم" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
+            <h3><span data-ar>غرفة نوم نفرين فاخرة</span><span data-en>Luxury double bedroom</span></h3>
+            <ul>
+              <li><span data-ar>تشكيلات جاهزة وتفصيل حسب المتاح</span><span data-en>Ready sets & custom options</span></li>
+              <li><span data-ar>توصيل وتركيب داخل المملكة</span><span data-en>Delivery & installation</span></li>
+              <li><span data-ar>استشارة سريعة عبر واتساب</span><span data-en>Quick consult on WhatsApp</span></li>
+            </ul>
+            <a class="btn btn-wa" href="https://wa.me/966558660352?text=غرفة نوم نفرين فاخرة" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
-          <img src="images/product-02.jpg" alt="خزائن ودواليب" loading="lazy" width="400" height="220">
+          <img src="images/product-02.jpg" alt="خزائن ودواليب تفصيل — ماي روم" loading="lazy" width="400" height="220" class="zoomable" data-full="images/product-02.jpg">
           <div class="body">
             <span class="tag"><span data-ar>خزائن</span><span data-en>Wardrobes</span></span>
-            <h3><span data-ar>خزائن ودواليب</span><span data-en>Wardrobes & closets</span></h3>
-            <ul><li><span data-ar>دواليب عملية</span><span data-en>Practical wardrobes</span></li><li><span data-ar>مقاسات للشقق والمنازل</span><span data-en>Apartment & home sizes</span></li><li><span data-ar>صور عبر واتساب</span><span data-en>Photos via WhatsApp</span></li></ul>
-            <a class="btn btn-wa" href="https://wa.me/966558660352?text=خزائن ودواليب%20-%20ماي%20روم" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
+            <h3><span data-ar>خزائن ودواليب تفصيل</span><span data-en>Custom wardrobes</span></h3>
+            <ul>
+              <li><span data-ar>تشكيلات جاهزة وتفصيل حسب المتاح</span><span data-en>Ready sets & custom options</span></li>
+              <li><span data-ar>توصيل وتركيب داخل المملكة</span><span data-en>Delivery & installation</span></li>
+              <li><span data-ar>استشارة سريعة عبر واتساب</span><span data-en>Quick consult on WhatsApp</span></li>
+            </ul>
+            <a class="btn btn-wa" href="https://wa.me/966558660352?text=خزائن ودواليب تفصيل" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
-          <img src="images/product-03.jpg" alt="مراتب طبية وفندقية" loading="lazy" width="400" height="220">
+          <img src="images/product-03.jpg" alt="مراتب طبية وفندقية — ماي روم" loading="lazy" width="400" height="220" class="zoomable" data-full="images/product-03.jpg">
           <div class="body">
             <span class="tag"><span data-ar>مراتب</span><span data-en>Mattresses</span></span>
             <h3><span data-ar>مراتب طبية وفندقية</span><span data-en>Medical & hotel mattresses</span></h3>
-            <ul><li><span data-ar>مفرد · نفر ونص · نفرين</span><span data-en>Single · Queen · King</span></li><li><span data-ar>كثافات حسب احتياجك</span><span data-en>Density as needed</span></li><li><span data-ar>استشارة سريعة</span><span data-en>Quick consultation</span></li></ul>
-            <a class="btn btn-wa" href="https://wa.me/966558660352?text=مراتب طبية وفندقية%20-%20ماي%20روم" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
+            <ul>
+              <li><span data-ar>تشكيلات جاهزة وتفصيل حسب المتاح</span><span data-en>Ready sets & custom options</span></li>
+              <li><span data-ar>توصيل وتركيب داخل المملكة</span><span data-en>Delivery & installation</span></li>
+              <li><span data-ar>استشارة سريعة عبر واتساب</span><span data-en>Quick consult on WhatsApp</span></li>
+            </ul>
+            <a class="btn btn-wa" href="https://wa.me/966558660352?text=مراتب طبية وفندقية" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
-          <img src="images/product-04.jpg" alt="غرفة نوم أطفال" loading="lazy" width="400" height="220">
+          <img src="images/product-04.jpg" alt="غرفة نوم أطفال — ماي روم" loading="lazy" width="400" height="220" class="zoomable" data-full="images/product-04.jpg">
           <div class="body">
             <span class="tag"><span data-ar>أطفال</span><span data-en>Kids</span></span>
             <h3><span data-ar>غرفة نوم أطفال</span><span data-en>Kids bedroom</span></h3>
-            <ul><li><span data-ar>تصاميم عملية</span><span data-en>Practical designs</span></li><li><span data-ar>مقاسات للشقق</span><span data-en>Apartment sizes</span></li><li><span data-ar>تنسيق التوصيل</span><span data-en>Delivery arranged</span></li></ul>
-            <a class="btn btn-wa" href="https://wa.me/966558660352?text=غرفة نوم أطفال%20-%20ماي%20روم" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
+            <ul>
+              <li><span data-ar>تشكيلات جاهزة وتفصيل حسب المتاح</span><span data-en>Ready sets & custom options</span></li>
+              <li><span data-ar>توصيل وتركيب داخل المملكة</span><span data-en>Delivery & installation</span></li>
+              <li><span data-ar>استشارة سريعة عبر واتساب</span><span data-en>Quick consult on WhatsApp</span></li>
+            </ul>
+            <a class="btn btn-wa" href="https://wa.me/966558660352?text=غرفة نوم أطفال" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
-          <img src="images/product-05.jpg" alt="غرفة نوم عصرية" loading="lazy" width="400" height="220">
+          <img src="images/product-05.jpg" alt="غرفة نوم عصرية — ماي روم" loading="lazy" width="400" height="220" class="zoomable" data-full="images/product-05.jpg">
           <div class="body">
             <span class="tag"><span data-ar>غرف نوم</span><span data-en>Bedrooms</span></span>
             <h3><span data-ar>غرفة نوم عصرية</span><span data-en>Modern bedroom</span></h3>
-            <ul><li><span data-ar>تصميم أنيق</span><span data-en>Elegant design</span></li><li><span data-ar>خيارات حسب المتاح</span><span data-en>Options available</span></li><li><span data-ar>تواصل للتفاصيل</span><span data-en>Contact for details</span></li></ul>
-            <a class="btn btn-wa" href="https://wa.me/966558660352?text=غرفة نوم عصرية%20-%20ماي%20روم" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
+            <ul>
+              <li><span data-ar>تشكيلات جاهزة وتفصيل حسب المتاح</span><span data-en>Ready sets & custom options</span></li>
+              <li><span data-ar>توصيل وتركيب داخل المملكة</span><span data-en>Delivery & installation</span></li>
+              <li><span data-ar>استشارة سريعة عبر واتساب</span><span data-en>Quick consult on WhatsApp</span></li>
+            </ul>
+            <a class="btn btn-wa" href="https://wa.me/966558660352?text=غرفة نوم عصرية" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
-          <img src="images/product-06.jpg" alt="جلسة كنب عصرية" loading="lazy" width="400" height="220">
+          <img src="images/product-06.jpg" alt="جلسة كنب مودرن — ماي روم" loading="lazy" width="400" height="220" class="zoomable" data-full="images/product-06.jpg">
           <div class="body">
             <span class="tag"><span data-ar>كنب</span><span data-en>Sofas</span></span>
-            <h3><span data-ar>جلسة كنب عصرية</span><span data-en>Modern sofa set</span></h3>
-            <ul><li><span data-ar>ألوان متناسقة</span><span data-en>Coordinated colors</span></li><li><span data-ar>تصاميم عملية</span><span data-en>Practical designs</span></li><li><span data-ar>تواصل للمقاسات</span><span data-en>Contact for sizes</span></li></ul>
-            <a class="btn btn-wa" href="https://wa.me/966558660352?text=جلسة كنب عصرية%20-%20ماي%20روم" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
+            <h3><span data-ar>جلسة كنب مودرن</span><span data-en>Modern sofa set</span></h3>
+            <ul>
+              <li><span data-ar>تشكيلات جاهزة وتفصيل حسب المتاح</span><span data-en>Ready sets & custom options</span></li>
+              <li><span data-ar>توصيل وتركيب داخل المملكة</span><span data-en>Delivery & installation</span></li>
+              <li><span data-ar>استشارة سريعة عبر واتساب</span><span data-en>Quick consult on WhatsApp</span></li>
+            </ul>
+            <a class="btn btn-wa" href="https://wa.me/966558660352?text=جلسة كنب مودرن" target="_blank" rel="noopener"><span data-ar>اطلب عبر واتساب</span><span data-en>Order via WhatsApp</span></a>
           </div>
         </article>
-    </div>
-  </section>
+</div>
+</section>
+<section class="wrap" id="gallery">
+<h2><span data-ar>معرض الأعمال والصور</span><span data-en>Works & photo gallery</span></h2>
+<p class="sub"><span data-ar>اضغط على أي صورة لعرضها بحجم كامل</span><span data-en>Tap any photo to view full size</span></p>
+<div class="g-grid">
+        <figure class="g-item" data-full="images/work-01.jpg"><img src="images/work-01.jpg" alt="أعمال ماي روم 1" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-02.jpg"><img src="images/work-02.jpg" alt="أعمال ماي روم 2" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-03.jpg"><img src="images/work-03.jpg" alt="أعمال ماي روم 3" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-04.jpg"><img src="images/work-04.jpg" alt="أعمال ماي روم 4" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-05.jpg"><img src="images/work-05.jpg" alt="أعمال ماي روم 5" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-06.jpg"><img src="images/work-06.jpg" alt="أعمال ماي روم 6" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-07.jpg"><img src="images/work-07.jpg" alt="أعمال ماي روم 7" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-08.jpg"><img src="images/work-08.jpg" alt="أعمال ماي روم 8" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-09.jpg"><img src="images/work-09.jpg" alt="أعمال ماي روم 9" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-10.jpg"><img src="images/work-10.jpg" alt="أعمال ماي روم 10" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-11.jpg"><img src="images/work-11.jpg" alt="أعمال ماي روم 11" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-12.jpg"><img src="images/work-12.jpg" alt="أعمال ماي روم 12" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-13.jpg"><img src="images/work-13.jpg" alt="أعمال ماي روم 13" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-14.jpg"><img src="images/work-14.jpg" alt="أعمال ماي روم 14" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-15.jpg"><img src="images/work-15.jpg" alt="أعمال ماي روم 15" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-16.jpg"><img src="images/work-16.jpg" alt="أعمال ماي روم 16" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-17.jpg"><img src="images/work-17.jpg" alt="أعمال ماي روم 17" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-18.jpg"><img src="images/work-18.jpg" alt="أعمال ماي روم 18" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-19.jpg"><img src="images/work-19.jpg" alt="أعمال ماي روم 19" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-20.jpg"><img src="images/work-20.jpg" alt="أعمال ماي روم 20" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-21.jpg"><img src="images/work-21.jpg" alt="أعمال ماي روم 21" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-22.jpg"><img src="images/work-22.jpg" alt="أعمال ماي روم 22" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-23.jpg"><img src="images/work-23.jpg" alt="أعمال ماي روم 23" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-24.jpg"><img src="images/work-24.jpg" alt="أعمال ماي روم 24" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-25.jpg"><img src="images/work-25.jpg" alt="أعمال ماي روم 25" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-26.jpg"><img src="images/work-26.jpg" alt="أعمال ماي روم 26" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-27.jpg"><img src="images/work-27.jpg" alt="أعمال ماي روم 27" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-28.jpg"><img src="images/work-28.jpg" alt="أعمال ماي روم 28" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-29.jpg"><img src="images/work-29.jpg" alt="أعمال ماي روم 29" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-30.jpg"><img src="images/work-30.jpg" alt="أعمال ماي روم 30" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-31.jpg"><img src="images/work-31.jpg" alt="أعمال ماي روم 31" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-32.jpg"><img src="images/work-32.jpg" alt="أعمال ماي روم 32" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-33.jpg"><img src="images/work-33.jpg" alt="أعمال ماي روم 33" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-34.jpg"><img src="images/work-34.jpg" alt="أعمال ماي روم 34" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-35.jpg"><img src="images/work-35.jpg" alt="أعمال ماي روم 35" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-36.jpg"><img src="images/work-36.jpg" alt="أعمال ماي روم 36" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-37.jpg"><img src="images/work-37.jpg" alt="أعمال ماي روم 37" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/work-38.jpg"><img src="images/work-38.jpg" alt="أعمال ماي روم 38" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-01.jpg"><img src="images/product-01.jpg" alt="منتجات ماي روم 1" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-02.jpg"><img src="images/product-02.jpg" alt="منتجات ماي روم 2" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-03.jpg"><img src="images/product-03.jpg" alt="منتجات ماي روم 3" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-04.jpg"><img src="images/product-04.jpg" alt="منتجات ماي روم 4" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-05.jpg"><img src="images/product-05.jpg" alt="منتجات ماي روم 5" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-06.jpg"><img src="images/product-06.jpg" alt="منتجات ماي روم 6" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-07.jpg"><img src="images/product-07.jpg" alt="منتجات ماي روم 7" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-08.jpg"><img src="images/product-08.jpg" alt="منتجات ماي روم 8" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-09.jpg"><img src="images/product-09.jpg" alt="منتجات ماي روم 9" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-10.jpg"><img src="images/product-10.jpg" alt="منتجات ماي روم 10" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-11.jpg"><img src="images/product-11.jpg" alt="منتجات ماي روم 11" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-12.jpg"><img src="images/product-12.jpg" alt="منتجات ماي روم 12" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-13.jpg"><img src="images/product-13.jpg" alt="منتجات ماي روم 13" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-14.jpg"><img src="images/product-14.jpg" alt="منتجات ماي روم 14" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-15.jpg"><img src="images/product-15.jpg" alt="منتجات ماي روم 15" loading="lazy" width="400" height="300"></figure>
+        <figure class="g-item" data-full="images/product-16.jpg"><img src="images/product-16.jpg" alt="منتجات ماي روم 16" loading="lazy" width="400" height="300"></figure>
+</div>
+</section>
+<section class="wrap" id="videos">
+<h2><span data-ar>فيديوهات من المعرض</span><span data-en>Showroom videos</span></h2>
+<p class="sub"><span data-ar>شاهد التفاصيل قبل الزيارة أو الطلب</span><span data-en>See the details before visiting or ordering</span></p>
+<div class="videos">
+        <div class="video-card"><video src="videos/video-01.mp4" controls playsinline preload="metadata" poster="images/banner.jpg"></video><p><span data-ar>فيديو من معرض ماي روم</span><span data-en>My Room showroom video</span></p></div>
+        <div class="video-card"><video src="videos/video-02.mp4" controls playsinline preload="metadata" poster="images/banner.jpg"></video><p><span data-ar>فيديو من معرض ماي روم</span><span data-en>My Room showroom video</span></p></div>
+        <div class="video-card"><video src="videos/video-03.mp4" controls playsinline preload="metadata" poster="images/banner.jpg"></video><p><span data-ar>فيديو من معرض ماي روم</span><span data-en>My Room showroom video</span></p></div>
+        <div class="video-card"><video src="videos/video-04.mp4" controls playsinline preload="metadata" poster="images/banner.jpg"></video><p><span data-ar>فيديو من معرض ماي روم</span><span data-en>My Room showroom video</span></p></div>
+        <div class="video-card"><video src="videos/video-05.mp4" controls playsinline preload="metadata" poster="images/banner.jpg"></video><p><span data-ar>فيديو من معرض ماي روم</span><span data-en>My Room showroom video</span></p></div>
+        <div class="video-card"><video src="videos/video-06.mp4" controls playsinline preload="metadata" poster="images/banner.jpg"></video><p><span data-ar>فيديو من معرض ماي روم</span><span data-en>My Room showroom video</span></p></div>
+        <div class="video-card"><video src="videos/video-07.mp4" controls playsinline preload="metadata" poster="images/banner.jpg"></video><p><span data-ar>فيديو من معرض ماي روم</span><span data-en>My Room showroom video</span></p></div>
+        <div class="video-card"><video src="videos/video-08.mp4" controls playsinline preload="metadata" poster="images/banner.jpg"></video><p><span data-ar>فيديو من معرض ماي روم</span><span data-en>My Room showroom video</span></p></div>
+</div>
+</section>
 
-  <section class="wrap" id="gallery">
-    <h2><span data-ar>معرض الأعمال والصور</span><span data-en>Works & gallery</span></h2>
-    <p class="sub"><span data-ar>من أعمالنا وتشكيلة ماي روم</span><span data-en>From our works and My Room collection</span></p>
-    <div class="g-grid">
-        <figure class="g-item"><img src="images/work-01.jpg" alt="أعمال ماي روم 1" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-02.jpg" alt="أعمال ماي روم 2" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-03.jpg" alt="أعمال ماي روم 3" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-04.jpg" alt="أعمال ماي روم 4" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-05.jpg" alt="أعمال ماي روم 5" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-06.jpg" alt="أعمال ماي روم 6" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-07.jpg" alt="أعمال ماي روم 7" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-08.jpg" alt="أعمال ماي روم 8" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-09.jpg" alt="أعمال ماي روم 9" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-10.jpg" alt="أعمال ماي روم 10" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-11.jpg" alt="أعمال ماي روم 11" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-12.jpg" alt="أعمال ماي روم 12" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-13.jpg" alt="أعمال ماي روم 13" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-14.jpg" alt="أعمال ماي روم 14" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-15.jpg" alt="أعمال ماي روم 15" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-16.jpg" alt="أعمال ماي روم 16" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-17.jpg" alt="أعمال ماي روم 17" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-18.jpg" alt="أعمال ماي روم 18" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-19.jpg" alt="أعمال ماي روم 19" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-20.jpg" alt="أعمال ماي روم 20" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-21.jpg" alt="أعمال ماي روم 21" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-22.jpg" alt="أعمال ماي روم 22" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-23.jpg" alt="أعمال ماي روم 23" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-24.jpg" alt="أعمال ماي روم 24" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-25.jpg" alt="أعمال ماي روم 25" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-26.jpg" alt="أعمال ماي روم 26" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-27.jpg" alt="أعمال ماي روم 27" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-28.jpg" alt="أعمال ماي روم 28" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-29.jpg" alt="أعمال ماي روم 29" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-30.jpg" alt="أعمال ماي روم 30" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-31.jpg" alt="أعمال ماي روم 31" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-32.jpg" alt="أعمال ماي روم 32" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-33.jpg" alt="أعمال ماي روم 33" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-34.jpg" alt="أعمال ماي روم 34" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-35.jpg" alt="أعمال ماي روم 35" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/work-36.jpg" alt="أعمال ماي روم 36" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-01.jpg" alt="منتجات ماي روم 1" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-02.jpg" alt="منتجات ماي روم 2" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-03.jpg" alt="منتجات ماي روم 3" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-04.jpg" alt="منتجات ماي روم 4" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-05.jpg" alt="منتجات ماي روم 5" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-06.jpg" alt="منتجات ماي روم 6" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-07.jpg" alt="منتجات ماي روم 7" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-08.jpg" alt="منتجات ماي روم 8" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-09.jpg" alt="منتجات ماي روم 9" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-10.jpg" alt="منتجات ماي روم 10" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-11.jpg" alt="منتجات ماي روم 11" loading="lazy" width="400" height="300"></figure>
-        <figure class="g-item"><img src="images/product-12.jpg" alt="منتجات ماي روم 12" loading="lazy" width="400" height="300"></figure>
-    </div>
-  </section>
-
-  <section class="wrap" id="branches">
-    <h2><span data-ar>فروعنا على خرائط Google</span><span data-en>Our branches on Google Maps</span></h2>
-    <p class="sub"><span data-ar>4 مواقع — اضغط لفتح الموقع أو اكتب تقييمًا</span><span data-en>4 locations — open maps or leave a review</span></p>
-    <div class="branches">
-      <div class="branch">
-        <h3><span data-ar>ماي روم — النسيم (أحمد ابن حنبل)</span><span data-en>My Room — Al-Naseem (Ahmad Ibn Hanbal)</span></h3>
-        <p data-ar>الرياض · حي السلام / النسيم</p>
-        <p data-en>Riyadh · Al-Salam / Al-Naseem</p>
-        <p><a href="tel:0558660352">055 866 0352</a></p>
-        <a href="https://maps.app.goo.gl/FhCiHdmZXvMD96zd8" target="_blank" rel="noopener"><span data-ar>فتح على الخريطة</span><span data-en>Open in Maps</span></a>
-      </div>
-      <div class="branch">
-        <h3><span data-ar>ماي روم — خميس مشيط</span><span data-en>My Room — Khamis Mushait</span></h3>
-        <p data-ar>خميس مشيط</p>
-        <p data-en>Khamis Mushait</p>
-        <p><a href="tel:0575132030">057 513 2030</a></p>
-        <a href="https://share.google/PoRxc44tWaR4kbXXY" target="_blank" rel="noopener"><span data-ar>فتح على الخريطة</span><span data-en>Open in Maps</span></a>
-      </div>
-      <div class="branch">
-        <h3><span data-ar>ماي روم — شرورة</span><span data-en>My Room — Sharurah</span></h3>
-        <p data-ar>شرورة</p>
-        <p data-en>Sharurah</p>
-        <a href="https://share.google/iLNTRtoPslSeLu6PE" target="_blank" rel="noopener"><span data-ar>فتح على الخريطة</span><span data-en>Open in Maps</span></a>
-      </div>
-      <div class="branch">
-        <h3><span data-ar>ماي روم — خميس مشيط (فرع إضافي)</span><span data-en>My Room — Khamis Mushait (branch)</span></h3>
-        <p data-ar>خميس مشيط</p>
-        <p data-en>Khamis Mushait</p>
-        <p><a href="tel:0575132030">057 513 2030</a></p>
-        <a href="https://share.google/PoRxc44tWaR4kbXXY" target="_blank" rel="noopener"><span data-ar>فتح على الخريطة</span><span data-en>Open in Maps</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap" id="why">
-    <h2><span data-ar>لماذا ماي روم؟</span><span data-en>Why My Room?</span></h2>
-    <div class="trust">
-      <div class="trust-item"><strong data-ar>علامة تجارية مسجّلة</strong><strong data-en>Registered trademark</strong><span data-ar>شهادة الهيئة السعودية للملكية الفكرية</span><span data-en>Saudi IP Authority certificate</span></div>
-      <div class="trust-item"><strong data-ar>شركة الغرفة الفاخرة للأثاث</strong><strong data-en>Al-Ghurfa Al-Fakhira Furniture</strong><span data-ar>كيان موثّق</span><span data-en>Verified company</span></div>
-      <div class="trust-item"><strong data-ar>توصيل وتركيب</strong><strong data-en>Delivery & install</strong><span data-ar>داخل الرياض والمناطق</span><span data-en>Riyadh and regions</span></div>
-      <div class="trust-item"><strong data-ar>فروع متعددة</strong><strong data-en>Multiple branches</strong><span data-ar>الرياض · خميس مشيط · شرورة</span><span data-en>Riyadh · Khamis · Sharurah</span></div>
-    </div>
-  </section>
-
-  <section class="wrap" id="booking">
-    <h2 style="text-align:center"><span data-ar>اطلب عرض سعر</span><span data-en>Request a quote</span></h2>
-    <p class="sub" style="text-align:center"><span data-ar>أرسل طلبك عبر واتساب خلال ثوانٍ</span><span data-en>Send your request on WhatsApp in seconds</span></p>
-    <form class="form-card" id="quoteForm">
-      <label><span data-ar>الاسم</span><span data-en>Name</span></label>
-      <input name="name" required autocomplete="name">
-      <label><span data-ar>الجوال</span><span data-en>Phone</span></label>
-      <input name="phone" type="tel" required placeholder="05xxxxxxxx" autocomplete="tel">
-      <label><span data-ar>نوع الطلب</span><span data-en>Request type</span></label>
-      <select name="type">
-        <option value="غرفة نوم">غرفة نوم / Bedroom</option>
-        <option value="خزائن">خزائن / Wardrobes</option>
-        <option value="مراتب">مراتب / Mattresses</option>
-        <option value="كنب">كنب / Sofas</option>
-        <option value="أخرى">أخرى / Other</option>
-      </select>
-      <label><span data-ar>ملاحظات</span><span data-en>Notes</span></label>
-      <textarea name="notes" rows="3"></textarea>
-      <button class="btn btn-wa" type="submit" style="width:100%;margin-top:16px"><span data-ar>إرسال عبر واتساب</span><span data-en>Send via WhatsApp</span></button>
-    </form>
-  </section>
-
-  <section class="wrap faq" id="faq">
-    <h2><span data-ar>أسئلة شائعة</span><span data-en>FAQ</span></h2>
-    <details><summary data-ar>هل العلامة التجارية مسجّلة؟</summary><summary data-en>Is the trademark registered?</summary>
-      <p data-ar>نعم — ماي روم علامة تجارية مسجّلة لدى الهيئة السعودية للملكية الفكرية باسم شركة الغرفة الفاخرة للأثاث.</p>
-      <p data-en>Yes — My Room is a registered trademark under Al-Ghurfa Al-Fakhira Furniture Co.</p>
-    </details>
-    <details><summary data-ar>أين فروعكم؟</summary><summary data-en>Where are your branches?</summary>
-      <p data-ar>الرياض (النسيم / أحمد ابن حنبل)، خميس مشيط، وشرورة — الروابط في قسم الفروع.</p>
-      <p data-en>Riyadh (Al-Naseem), Khamis Mushait, and Sharurah — see Branches section.</p>
-    </details>
-    <details><summary data-ar>هل يتوفر توصيل وتركيب؟</summary><summary data-en>Do you deliver and install?</summary>
-      <p data-ar>نعم، نوفر التوصيل والتركيب حسب المدينة والاتفاق.</p>
-      <p data-en>Yes, delivery and installation depending on city and agreement.</p>
-    </details>
-  </section>
-
-  <footer>
-    <div class="wrap">
-      <p><strong data-ar>ماي روم</strong><strong data-en>My Room</strong> — <span data-ar>شركة الغرفة الفاخرة للأثاث</span><span data-en>Al-Ghurfa Al-Fakhira Furniture Co.</span></p>
-      <p style="margin-top:6px"><span data-ar>علامة تجارية مسجّلة · فئة 20 أثاث</span><span data-en>Registered trademark · Class 20 furniture</span></p>
-      <p style="margin-top:8px">
-        <a href="https://wa.me/966558660352" target="_blank" rel="noopener">واتساب 0558660352</a> ·
-        <a href="tel:0558660352">اتصال</a> ·
-        <a href="mailto:mayroom813@gmail.com">mayroom813@gmail.com</a>
-      </p>
-      <p style="margin-top:10px">
-        <a href="https://www.instagram.com/may_room1/" target="_blank" rel="noopener">Instagram</a> ·
-        <a href="https://www.tiktok.com/@may.room6" target="_blank" rel="noopener">TikTok</a>
-      </p>
-    </div>
-  </footer>
-
-  <div class="sticky-cta">
-    <a class="btn btn-call" href="tel:0558660352"><span data-ar>اتصال</span><span data-en>Call</span></a>
-    <a class="btn btn-wa" href="https://wa.me/966558660352" target="_blank" rel="noopener"><span data-ar>واتساب — اطلب الآن</span><span data-en>WhatsApp — Order</span></a>
-  </div>
-
-  <div class="drawer" id="drawer">
-    <div class="drawer-panel">
-      <h3 style="margin-bottom:12px"><span data-ar>القائمة</span><span data-en>Menu</span></h3>
-      <a href="#offers" class="drawer-link"><span data-ar>العروض</span><span data-en>Offers</span></a>
-      <a href="#gallery" class="drawer-link"><span data-ar>المعرض</span><span data-en>Gallery</span></a>
-      <a href="#branches" class="drawer-link"><span data-ar>الفروع</span><span data-en>Branches</span></a>
-      <a href="#booking" class="drawer-link"><span data-ar>طلب عرض سعر</span><span data-en>Quote</span></a>
-      <a href="#faq" class="drawer-link"><span data-ar>أسئلة شائعة</span><span data-en>FAQ</span></a>
-      <a href="https://wa.me/966558660352" target="_blank" rel="noopener">واتساب</a>
-      <a href="tel:0558660352"><span data-ar>اتصال 0558660352</span><span data-en>Call 0558660352</span></a>
-    </div>
-  </div>
-
-  <script>
-  (function(){
-    var root=document.documentElement;
-    function applyTheme(th){
-      root.setAttribute('data-theme',th);
-      localStorage.setItem('mr-theme',th);
-      var btn=document.getElementById('themeToggle');
-      if(btn){btn.innerHTML=th==='dark'?'☀️ <span data-ar>نهاري</span><span data-en>Light</span>':'🌙 <span data-ar>ليلي</span><span data-en>Dark</span>';}
-    }
-    function applyLang(lang){
-      root.setAttribute('data-lang',lang);
-      root.setAttribute('lang',lang==='en'?'en':'ar');
-      root.setAttribute('dir',lang==='en'?'ltr':'rtl');
-      localStorage.setItem('mr-lang',lang);
-      var btn=document.getElementById('langToggle');
-      if(btn) btn.textContent=lang==='en'?'🌐 AR':'🌐 EN';
-    }
-    applyTheme(localStorage.getItem('mr-theme')||'light');
-    applyLang(localStorage.getItem('mr-lang')||'ar');
-    document.getElementById('themeToggle').onclick=function(){applyTheme((root.getAttribute('data-theme')||'light')==='dark'?'light':'dark');};
-    document.getElementById('langToggle').onclick=function(){applyLang((root.getAttribute('data-lang')||'ar')==='ar'?'en':'ar');};
-    var drawer=document.getElementById('drawer');
-    document.getElementById('menuBtn').onclick=function(){drawer.classList.add('open');};
-    drawer.onclick=function(e){if(e.target===drawer||e.target.classList.contains('drawer-link')) drawer.classList.remove('open');};
-    // promo
-    function buildPromo(){
-      var now=new Date();
-      var day=now.getDay();
-      var nat=new Date(now.getFullYear(),8,23);
-      var diff=(nat-now)/864e5;
-      var msg;
-      if(diff>=0&&diff<=20) msg='عرض اليوم الوطني — خصم خاص عبر واتساب';
-      else if(day===5||day===4) msg='عرض الجمعة — خصم إضافي على الطلبات الجديدة عبر واتساب';
-      else msg='عروض ماي روم — غرف نوم · خزائن · مراتب — تواصل واتساب';
-      var track=document.getElementById('promoTrack');
-      var html='';
-      for(var i=0;i<6;i++) html+='<span class="item">'+msg+'</span>';
-      track.innerHTML=html+html;
-    }
-    buildPromo();
-    // form
-    document.getElementById('quoteForm').onsubmit=function(e){
-      e.preventDefault();
-      var fd=new FormData(e.target);
-      var t='طلب من موقع ماي روم%0Aالاسم: '+encodeURIComponent(fd.get('name'))+'%0Aالجوال: '+encodeURIComponent(fd.get('phone'))+'%0Aالنوع: '+encodeURIComponent(fd.get('type'))+'%0Aملاحظات: '+encodeURIComponent(fd.get('notes')||'-');
-      window.open('https://wa.me/966558660352?text='+t,'_blank');
-    };
-    if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(function(){});}
-  })();
-  </script>
-</body>
-</html>
+<section class="wrap" id="branches">
+<h2><span data-ar>فروع ماي روم على Google Maps</span><span data-en>My Room branches on Google Maps</span></h2>
+<p class="sub"><span data-ar>4 مواقع — افتح الخريطة أو اترك تقييمك</span><span data-en>4 locations — open maps or leave a review</span></p>
+<div class="branches">
+<div class="branch"><h3><span data-ar>ماي روم — النسيم (أحمد ابن حنبل)</span><span data-en>My Room — Al-Naseem</span></h3>
+<p data-ar>الرياض · حي السلام / النسيم</p><p data-en>Riyadh · Al-Salam / Al-Naseem</p>
+<p><a href="tel:0558660352">055 866 0352</a></p>
+<a class="map" href="https://maps.app.goo.gl/FhCiHdmZXvMD96zd8" target="_blank" rel="noopener"><span data-ar>فتح على الخريطة</span><span data-en>Open in Maps</span></a></div>
+<div class="branch"><h3><span data-ar>ماي روم — خميس مشيط</span><span data-en>My Room — Khamis Mushait</span></h3>
+<p><a href="tel:0575132030">057 513 2030</a></p>
+<a class="map" href="https://share.google/PoRxc44tWaR4kbXXY" target="_blank" rel="noopener"><span data-ar>فتح على الخريطة</span><span data-en>Open in Maps</span></a></div>
+<div class="branch"><h3><span data-ar>ماي روم — شرورة</span><span data-en>My Room — Sharurah</span></h3>
+<a class="map" href="https://share.google/iLNTRtoPslSeLu6PE" target="_blank" rel="noopener"><span data-ar>فتح على الخريطة</span><span data-en>Open in Maps</span></a></div>
+<div class="branch"><h3><span data-ar>ماي روم — خميس مشيط (فرع)</span><span data-en>My Room — Khamis Mushait (branch)</span></h3>
+<p><a href="tel:0575132030">057 513 2030</a></p>
+<a class="map" href="https://share.google/PoRxc44tWaR4kbXXY" target="_blank" rel="noopener"><span data-ar>فتح على الخريطة</span><span data-en>Open in Maps</span></a></div>
+</div></section>
+<section class="wrap" id="blog">
+<h2><span data-ar>مدونة ماي روم</span><span data-en>My Room blog</span></h2>
+<p class="sub"><span data-ar>أدلة عملية تساعدك تختار غرفتك وخزانتك ومرتبتك</span><span data-en>Practical guides for bedrooms, wardrobes & mattresses</span></p>
+<div class="blog-grid">
+<article class="blog-card"><h3 data-ar>كيف تختار غرفة نوم تناسب مساحتك؟</h3><h3 data-en>How to choose a bedroom for your space</h3>
+<a href="blog/choose-bedroom.html"><span data-ar>اقرأ المقال</span><span data-en>Read article</span></a></article>
+<article class="blog-card"><h3 data-ar>خزائن ودواليب: أيها أنسب لشقتك؟</h3><h3 data-en>Wardrobes: which fits your apartment?</h3>
+<a href="blog/wardrobe-guide.html"><span data-ar>اقرأ المقال</span><span data-en>Read article</span></a></article>
+<article class="blog-card"><h3 data-ar>مراتب طبية أم فندقية؟</h3><h3 data-en>Medical or hotel mattress?</h3>
+<a href="blog/mattress-guide.html"><span data-ar>اقرأ المقال</span><span data-en>Read article</span></a></article>
+<article class="blog-card"><h3 data-ar>كل مقالات المدونة</h3><h3 data-en>All blog posts</h3>
+<a href="blog/index.html"><span data-ar>فتح المدونة</span><span data-en>Open blog</span></a></article>
+</div></section>
+<section class="wrap" id="why">
+<h2><span data-ar>لماذا ماي روم؟</span><span data-en>Why My Room?</span></h2>
+<div class="trust">
+<div class="trust-item"><strong data-ar>علامة تجارية مسجّلة</strong><strong data-en>Registered trademark</strong><span data-ar>الهيئة السعودية للملكية الفكرية</span><span data-en>Saudi IP Authority</span></div>
+<div class="trust-item"><strong data-ar>شركة الغرفة الفاخرة للأثاث</strong><strong data-en>Al-Ghurfa Al-Fakhira Furniture</strong></div>
+<div class="trust-item"><strong data-ar>فروع متعددة</strong><strong data-en>Multiple branches</strong><span data-ar>الرياض · خميس مشيط · شرورة</span><span data-en>Riyadh · Khamis · Sharurah</span></div>
+<div class="trust-item"><strong data-ar>توصيل وتركيب</strong><strong data-en>Delivery & installation</strong></div>
+</div></section>
+<section class="wrap" id="booking">
+<h2 style="text-align:center"><span data-ar>اطلب عرض سعر الآن</span><span data-en>Request a quote now</span></h2>
+<p class="sub" style="text-align:center"><span data-ar>نرد عليك عبر واتساب بأسرع وقت</span><span data-en>We reply on WhatsApp quickly</span></p>
+<form class="form-card" id="quoteForm">
+<label><span data-ar>الاسم</span><span data-en>Name</span></label><input name="name" required autocomplete="name">
+<label><span data-ar>الجوال</span><span data-en>Phone</span></label><input name="phone" type="tel" required placeholder="05xxxxxxxx" autocomplete="tel">
+<label><span data-ar>نوع الطلب</span><span data-en>Request type</span></label>
+<select name="type"><option value="غرفة نوم">غرفة نوم / Bedroom</option><option value="خزائن">خزائن / Wardrobes</option><option value="مراتب">مراتب / Mattresses</option><option value="كنب">كنب / Sofas</option><option value="أخرى">أخرى / Other</option></select>
+<label><span data-ar>ملاحظات</span><span data-en>Notes</span></label><textarea name="notes" rows="3"></textarea>
+<button class="btn btn-wa" type="submit" style="width:100%;margin-top:16px"><span data-ar>إرسال عبر واتساب</span><span data-en>Send via WhatsApp</span></button>
+</form></section>
+<section class="wrap faq" id="faq">
+<h2><span data-ar>أسئلة شائعة</span><span data-en>FAQ</span></h2>
+<details><summary data-ar>هل ماي روم علامة تجارية مسجّلة؟</summary><summary data-en>Is My Room a registered trademark?</summary>
+<p data-ar>نعم، مسجّلة لدى الهيئة السعودية للملكية الفكرية باسم شركة الغرفة الفاخرة للأثاث.</p>
+<p data-en>Yes, registered with the Saudi Authority for Intellectual Property.</p></details>
+<details><summary data-ar>أين فروعكم؟</summary><summary data-en>Where are your branches?</summary>
+<p data-ar>الرياض (النسيم)، خميس مشيط، وشرورة.</p><p data-en>Riyadh (Al-Naseem), Khamis Mushait, and Sharurah.</p></details>
+<details><summary data-ar>هل يوجد توصيل وتركيب؟</summary><summary data-en>Do you deliver and install?</summary>
+<p data-ar>نعم حسب المدينة والاتفاق عند الطلب.</p><p data-en>Yes, depending on city and agreement.</p></details>
+</section>
+<footer><div class="wrap">
+<p><strong>ماي روم My Room</strong> — <span data-ar>شركة الغرفة الفاخرة للأثاث</span><span data-en>Al-Ghurfa Al-Fakhira Furniture Co.</span></p>
+<p style="margin-top:6px"><span data-ar>علامة تجارية مسجّلة · فئة 20 أثاث</span><span data-en>Registered trademark · Class 20 furniture</span></p>
+<p style="margin-top:8px"><a href="https://wa.me/966558660352" target="_blank" rel="noopener">واتساب 0558660352</a> · <a href="tel:0558660352">اتصال</a> · <a href="mailto:mayroom813@gmail.com">mayroom813@gmail.com</a></p>
+<p style="margin-top:10px"><a href="https://www.instagram.com/may_room1/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@may.room6" target="_blank" rel="noopener">TikTok</a> · <a href="blog/index.html"><span data-ar>المدونة</span><span data-en>Blog</span></a></p>
+</div></footer>
+<div class="sticky-cta">
+<a class="btn btn-call" href="tel:0558660352"><span data-ar>اتصال</span><span data-en>Call</span></a>
+<a class="btn btn-wa" href="https://wa.me/966558660352" target="_blank" rel="noopener"><span data-ar>واتساب — اطلب الآن</span><span data-en>WhatsApp — Order</span></a>
+</div>
+<div class="drawer" id="drawer"><div class="drawer-panel">
+<h3 style="margin-bottom:12px"><span data-ar>القائمة</span><span data-en>Menu</span></h3>
+<a href="#offers" class="drawer-link"><span data-ar>العروض</span><span data-en>Offers</span></a>
+<a href="#gallery" class="drawer-link"><span data-ar>المعرض</span><span data-en>Gallery</span></a>
+<a href="#videos" class="drawer-link"><span data-ar>الفيديوهات</span><span data-en>Videos</span></a>
+<a href="#branches" class="drawer-link"><span data-ar>الفروع</span><span data-en>Branches</span></a>
+<a href="#blog" class="drawer-link"><span data-ar>المدونة</span><span data-en>Blog</span></a>
+<a href="#booking" class="drawer-link"><span data-ar>طلب عرض سعر</span><span data-en>Quote</span></a>
+<a href="#faq" class="drawer-link"><span data-ar>أسئلة شائعة</span><span data-en>FAQ</span></a>
+<a href="https://wa.me/966558660352" target="_blank" rel="noopener">واتساب</a>
+</div></div>
+<div class="lightbox" id="lightbox"><button type="button" class="close" id="lbClose" aria-label="close">×</button><img id="lbImg" alt=""></div>
+<script>
+(function(){
+var root=document.documentElement;
+function applyTheme(th){root.setAttribute('data-theme',th);localStorage.setItem('mr-theme',th);var b=document.getElementById('themeToggle');if(b)b.innerHTML=th==='dark'?'☀️ <span data-ar>نهاري</span><span data-en>Light</span>':'🌙 <span data-ar>ليلي</span><span data-en>Dark</span>';}
+function applyLang(lang){root.setAttribute('data-lang',lang);root.setAttribute('lang',lang==='en'?'en':'ar');root.setAttribute('dir',lang==='en'?'ltr':'rtl');localStorage.setItem('mr-lang',lang);var b=document.getElementById('langToggle');if(b)b.textContent=lang==='en'?'🌐 AR':'🌐 EN';}
+applyTheme(localStorage.getItem('mr-theme')||'light');applyLang(localStorage.getItem('mr-lang')||'ar');
+document.getElementById('themeToggle').onclick=function(){applyTheme((root.getAttribute('data-theme')||'light')==='dark'?'light':'dark');};
+document.getElementById('langToggle').onclick=function(){applyLang((root.getAttribute('data-lang')||'ar')==='ar'?'en':'ar');};
+var drawer=document.getElementById('drawer');
+document.getElementById('menuBtn').onclick=function(){drawer.classList.add('open');};
+drawer.onclick=function(e){if(e.target===drawer||e.target.classList.contains('drawer-link'))drawer.classList.remove('open');};
+var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg');
+function openLb(src){lbImg.src=src;lb.classList.add('open');document.body.style.overflow='hidden';}
+function closeLb(){lb.classList.remove('open');lbImg.src='';document.body.style.overflow='';}
+document.getElementById('lbClose').onclick=closeLb;lb.onclick=function(e){if(e.target===lb)closeLb();};
+document.querySelectorAll('.g-item, .zoomable').forEach(function(el){el.addEventListener('click',function(){var src=el.getAttribute('data-full')||(el.tagName==='IMG'?el.src:(el.querySelector('img')&&el.querySelector('img').src));if(src)openLb(src);});});
+var now=new Date(),day=now.getDay(),nat=new Date(now.getFullYear(),8,23),diff=(nat-now)/864e5,msg;
+if(diff>=0&&diff<=20) msg='عرض اليوم الوطني — خصم خاص عبر واتساب ماي روم';
+else if(day===5||day===4) msg='عرض الجمعة — خصم إضافي على الطلبات الجديدة عبر واتساب';
+else msg='ماي روم — غرف نوم · خزائن · مراتب — تواصل واتساب 0558660352';
+var h='';for(var i=0;i<6;i++)h+='<span class="item">'+msg+'</span>';
+document.getElementById('promoTrack').innerHTML=h+h;
+document.getElementById('quoteForm').onsubmit=function(e){e.preventDefault();var fd=new FormData(e.target);var t='طلب من موقع ماي روم%0Aالاسم: '+encodeURIComponent(fd.get('name'))+'%0Aالجوال: '+encodeURIComponent(fd.get('phone'))+'%0Aالنوع: '+encodeURIComponent(fd.get('type'))+'%0Aملاحظات: '+encodeURIComponent(fd.get('notes')||'-');window.open('https://wa.me/966558660352?text='+t,'_blank');};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(function(){});
+})();
+</script>
+</body></html>

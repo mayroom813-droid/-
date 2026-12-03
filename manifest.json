@@ -1,7 +1,6 @@
 {
   "name": "ماي روم | My Room",
   "short_name": "My Room",
-  "description": "غرف نوم وخزائن ومراتب — شركة الغرفة الفاخرة للأثاث",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f172a",
