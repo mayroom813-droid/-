@@ -104,6 +104,18 @@ html[data-lang="en"] p[data-en],html[data-lang="en"] h1[data-en],html[data-lang=
 .map.review{margin-inline-start:10px;opacity:.95}
 .branch .map{display:inline-block;margin-top:8px}
 
+
+.pay-strip{background:#f8fafc;border-bottom:1px solid #e2e8f0;padding:10px 12px}
+html[data-theme="dark"] .pay-strip{background:#0f172a;border-bottom-color:#1e293b}
+.pay-strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 10px;max-width:1100px;margin:0 auto}
+.pay-strip .chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid #e2e8f0;font-size:.78rem;font-weight:700;color:#0f172a;line-height:1.2;white-space:nowrap}
+html[data-theme="dark"] .pay-strip .chip{background:#1e293b;border-color:#334155;color:#f1f5f9}
+.pay-strip .chip.hi{background:#ecfdf5;border-color:#a7f3d0;color:#065f46}
+html[data-theme="dark"] .pay-strip .chip.hi{background:#064e3b;border-color:#047857;color:#a7f3d0}
+.pay-strip .chip.pay{background:#eff6ff;border-color:#bfdbfe;color:#1e3a8a}
+html[data-theme="dark"] .pay-strip .chip.pay{background:#1e3a5f;border-color:#3b82f6;color:#bfdbfe}
+@media(max-width:640px){.pay-strip .chip{font-size:.72rem;padding:5px 9px}}
+
 </style>
 </head>
 <body>
@@ -116,6 +128,20 @@ html[data-lang="en"] p[data-en],html[data-lang="en"] h1[data-en],html[data-lang=
 <button type="button" class="toggle-btn" id="langToggle">🌐 EN</button>
 <button type="button" class="menu-btn" id="menuBtn" aria-label="menu"><span></span><span></span><span></span></button>
 </div></div></header>
+
+<div class="pay-strip" role="region" aria-label="التوصيل والتركيب ووسائل الدفع">
+<div class="wrap">
+<span class="chip hi"><span data-ar>🚚 توصيل مجاني</span><span data-en>🚚 Free delivery</span></span>
+<span class="chip hi"><span data-ar>🔧 تركيب مجاني</span><span data-en>🔧 Free installation</span></span>
+<span class="chip pay"><span data-ar>مدى / سحب آلي</span><span data-en>Mada / Debit</span></span>
+<span class="chip pay"><span data-ar>Apple Pay</span><span data-en>Apple Pay</span></span>
+<span class="chip pay"><span data-ar>Google Pay</span><span data-en>Google Pay</span></span>
+<span class="chip pay"><span data-ar>NFC · دفع لاتلامسي</span><span data-en>NFC · Contactless</span></span>
+<span class="chip pay"><span data-ar>تابي</span><span data-en>Tabby</span></span>
+<span class="chip pay"><span data-ar>تمارا</span><span data-en>Tamara</span></span>
+</div>
+</div>
+
 <section class="hero">
 <img class="hero-bg" src="images/banner.jpg" alt="ماي روم — غرف نوم فاخرة في الرياض" width="1200" height="600" loading="lazy">
 <div class="hero-content"><div class="wrap">
