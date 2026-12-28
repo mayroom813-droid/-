@@ -52,4 +52,25 @@
   <url><loc>https://myroom.com.sa/blog/nassim-furniture-street-guide.html</loc><priority>0.7</priority></url>
   <url><loc>https://myroom.com.sa/blog/sofa-sets-living-tips.html</loc><priority>0.7</priority></url>
   <url><loc>https://myroom.com.sa/blog/bedroom-seo-buyers-intent.html</loc><priority>0.7</priority></url>
+
+  <url>
+    <loc>https://myroom.com.sa/warranty.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://myroom.com.sa/about.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://myroom.com.sa/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://myroom.com.sa/faq-page.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
