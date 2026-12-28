@@ -164,10 +164,10 @@ html[data-theme="dark"] .pay-strip .chip.pay{background:#1e3a5f;border-color:#3b
 .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px;margin-top:18px}
 .cat-card{background:var(--card,#fff);border:1px solid var(--line,#e2e8f0);border-radius:16px;padding:18px 12px 14px;text-align:center;box-shadow:0 2px 10px rgba(15,23,42,.05);transition:transform .15s,box-shadow .15s;text-decoration:none;color:inherit;display:block}
 .cat-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(15,23,42,.12)}
-.cat-card .circ{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto 12px;display:block;border:3px solid #e2e8f0;background:#f1f5f9}
+.cat-card .circ{width:88px;height:88px;border-radius:50%;object-fit:contain;margin:0 auto 12px;display:block;border:3px solid #e2e8f0;background:#f8fafc;padding:4px}
 .cat-card h3{font-size:.95rem;font-weight:700;margin:0 0 4px;color:var(--brand2,#0d9488)}
 .cat-card p{font-size:.78rem;color:var(--muted,#64748b);margin:0}
-@media(min-width:640px){.cat-grid{grid-template-columns:repeat(3,1fr);gap:18px}.cat-card .circ{width:110px;height:110px}}
+@media(min-width:640px){.cat-grid{grid-template-columns:repeat(3,1fr);gap:18px}.cat-card .circ{width:110px;height:110px;object-fit:contain}}
 @media(min-width:900px){.cat-grid{grid-template-columns:repeat(6,1fr)}}
 </style>
 <h2><span data-ar>تسوق حسب التصنيف</span><span data-en>Shop by category</span></h2>
@@ -175,7 +175,7 @@ html[data-theme="dark"] .pay-strip .chip.pay{background:#1e3a5f;border-color:#3b
 <div class="cat-grid">
 <a class="cat-card" href="sets.html">
 <img class="circ" src="images/sets/set-01.jpg" alt="أطقم غرف نوم متكاملة — ماي روم" loading="lazy" width="110" height="110">
-<h3><span data-ar>أطقم متكاملة</span><span data-en>Complete sets</span></h3>
+<h3><span data-ar>أطقم متنوعة متكاملة</span><span data-en>Complete sets</span></h3>
 <p><span data-ar>غرفة كاملة</span><span data-en>Full bedroom</span></p>
 </a>
 <a class="cat-card" href="beds.html">
@@ -186,12 +186,12 @@ html[data-theme="dark"] .pay-strip .chip.pay{background:#1e3a5f;border-color:#3b
 <a class="cat-card" href="beds.html">
 <img class="circ" src="images/beds/bed-12.jpg" alt="السراير — ماي روم" loading="lazy" width="110" height="110">
 <h3><span data-ar>السراير</span><span data-en>Beds</span></h3>
-<p><span data-ar>79 موديل</span><span data-en>79 models</span></p>
+<p><span data-ar>56 موديل</span><span data-en>79 models</span></p>
 </a>
 <a class="cat-card" href="wardrobes.html">
 <img class="circ" src="images/wardrobes/wardrobe-01.jpg" alt="الدواليب — ماي روم" loading="lazy" width="110" height="110">
 <h3><span data-ar>الدواليب</span><span data-en>Wardrobes</span></h3>
-<p><span data-ar>13 موديل</span><span data-en>13 models</span></p>
+<p><span data-ar>12 موديل</span><span data-en>13 models</span></p>
 </a>
 <a class="cat-card" href="vanities.html">
 <img class="circ" src="images/vanities/vanity-01.jpg" alt="التسريحات — ماي روم" loading="lazy" width="110" height="110">

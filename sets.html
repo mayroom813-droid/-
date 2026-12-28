@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أطقم غرف النوم المتكاملة — ماي روم</title>
-<meta name="description" content="أطقم غرف نوم متناسقة الألوان والتصميم — جاهزة للتوصيل والتركيب">
+<title>أطقم متنوعة متكاملة — ماي روم</title>
+<meta name="description" content="أطقم متنوعة متكاملة من ماي روم — سرير ودولاب وتسريحة. توصيل وتركيب مجاني + ضمان 5 سنوات في الرياض وخميس مشيط وشرورة.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://myroom.com.sa/sets.html">
 <link rel="icon" href="images/icon-192.png">
@@ -19,7 +19,6 @@ a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
 .logo img{width:38px;height:38px;border-radius:10px;object-fit:cover}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--brand);color:#fff!important;padding:10px 16px;border-radius:12px;font-weight:700;border:0;cursor:pointer}
 .btn:hover{background:var(--brand2);text-decoration:none}
-.btn-outline{background:#fff;color:var(--brand)!important;border:1.5px solid var(--brand)}
 .wrap{max-width:1100px;margin:0 auto;padding:18px 14px 40px}
 .crumb{font-size:.9rem;color:var(--muted);margin-bottom:10px}
 .crumb a{color:var(--muted)}
@@ -29,89 +28,312 @@ h1{font-size:1.45rem;margin:0 0 6px;color:var(--text)}
 @media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}}
 @media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(15,23,42,.04)}
-.card img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#f1f5f9;display:block}
+.card .img-wrap{background:#f1f5f9;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;cursor:zoom-in;position:relative}
+.card .img-wrap img{width:100%;height:100%;object-fit:contain;display:block;padding:8px}
 .card .body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card h3{font-size:.95rem;margin:0;line-height:1.4}
+.card h3{font-size:.92rem;margin:0;line-height:1.4}
 .card p{font-size:.82rem;color:var(--muted);margin:0;flex:1}
 .card .wa{margin-top:8px;width:100%;text-align:center;padding:9px 10px;font-size:.88rem}
 footer{border-top:1px solid var(--line);padding:18px 14px;text-align:center;color:var(--muted);font-size:.88rem}
 footer a{margin:0 6px}
 .float-wa{position:fixed;bottom:18px;left:18px;z-index:30;width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.2)}
 .float-wa svg{width:28px;height:28px;fill:#fff}
+/* Lightbox */
+.lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:100;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:92vh;object-fit:contain;border-radius:8px;box-shadow:0 8px 40px rgba(0,0,0,.5)}
+.lb .x{position:absolute;top:12px;left:12px;background:#fff;border:0;width:40px;height:40px;border-radius:50%;font-size:1.4rem;cursor:pointer;font-weight:700}
 </style>
 </head>
 <body>
 <div class="top"><div class="inner">
 <a class="logo" href="/"><img src="images/logo.jpg" alt="ماي روم" width="38" height="38"><span>ماي روم</span></a>
-<a class="btn" href="https://wa.me/966558660352?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA" target="_blank" rel="noopener">واتساب</a>
+<a class="btn" href="https://wa.me/966558660352?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%20%D8%A7%D9%84%D9%86%D9%88%D9%85" target="_blank" rel="noopener">واتساب</a>
 </div></div>
 <div class="wrap">
-<p class="crumb"><a href="/">الرئيسية</a> ‹ <a href="/#shop-by">تسوق حسب التصنيف</a> ‹ أطقم متكاملة</p>
-<h1>أطقم متكاملة</h1>
-<p class="sub">أطقم غرف نوم متناسقة الألوان والتصميم — جاهزة للتوصيل والتركيب — 8 أطقم</p>
+<p class="crumb"><a href="/">الرئيسية</a> ‹ <a href="/#shop-by">تسوق حسب التصنيف</a> ‹ أطقم متنوعة متكاملة</p>
+<h1>أطقم متنوعة متكاملة</h1>
+<p class="sub">تشكيلة كبيرة من الأطقم المتنوعة المتكاملة — سرير + دولاب + تسريحة — توصيل وتركيب مجاني + ضمان 5 سنوات — 40 موديل</p>
 <div class="grid">
 <article class="card">
-<img src="images/sets/set-01.jpg" alt="طقم غرفة نوم متكامل — موديل 01 — ماي روم" loading="lazy" width="400" height="400">
+<div class="img-wrap" onclick="openLb('images/sets/set-01.jpg','طقم غرفة نوم متكامل فاخر — موديل 01')"><img src="images/sets/set-01.jpg" alt="طقم غرفة نوم متكامل فاخر — موديل 01 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
 <div class="body">
-<h3>طقم غرفة نوم متكامل — موديل 01</h3>
-<p>غرفة متكاملة متناسقة الألوان والتصميم — جاهزة للتركيب.</p>
-<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2001" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+<h3>طقم غرفة نوم متكامل فاخر — موديل 01</h3>
+<p>طقم متكامل جاهز للتوصيل والتركيب — ضمان 5 سنوات.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%20%D9%81%D8%A7%D8%AE%D8%B1%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2001" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div>
-</article>
-<article class="card">
-<img src="images/sets/set-02.jpg" alt="طقم سرير + كمدينو — موديل 02 — ماي روم" loading="lazy" width="400" height="400">
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-02.jpg','طقم غرفة نوم مودرن — موديل 02')"><img src="images/sets/set-02.jpg" alt="طقم غرفة نوم مودرن — موديل 02 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
 <div class="body">
-<h3>طقم سرير + كمدينو — موديل 02</h3>
-<p>سرير مع كمدينو بتشطيب موحد لمظهر احترافي.</p>
-<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%3A%20%D8%B7%D9%82%D9%85%20%D8%B3%D8%B1%D9%8A%D8%B1%20%2B%20%D9%83%D9%85%D8%AF%D9%8A%D9%86%D9%88%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2002" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+<h3>طقم غرفة نوم مودرن — موديل 02</h3>
+<p>تصميم عصري يناسب الشقق والفلل الحديثة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D9%88%D8%AF%D8%B1%D9%86%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2002" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div>
-</article>
-<article class="card">
-<img src="images/sets/set-03.jpg" alt="طقم غرفة فاخر كامل — موديل 03 — ماي روم" loading="lazy" width="400" height="400">
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-03.jpg','طقم سرير + دولاب + تسريحة — موديل 03')"><img src="images/sets/set-03.jpg" alt="طقم سرير + دولاب + تسريحة — موديل 03 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
 <div class="body">
-<h3>طقم غرفة فاخر كامل — موديل 03</h3>
-<p>طقم فاخر يشمل القطع الأساسية بغرفة النوم.</p>
-<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%81%D8%A7%D8%AE%D8%B1%20%D9%83%D8%A7%D9%85%D9%84%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2003" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+<h3>طقم سرير + دولاب + تسريحة — موديل 03</h3>
+<p>تجميعة متناسقة من السرير والدولاب والتسريحة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%B3%D8%B1%D9%8A%D8%B1%20%2B%20%D8%AF%D9%88%D9%84%D8%A7%D8%A8%20%2B%20%D8%AA%D8%B3%D8%B1%D9%8A%D8%AD%D8%A9%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2003" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div>
-</article>
-<article class="card">
-<img src="images/sets/set-04.jpg" alt="طقم مودرن متناسق — موديل 04 — ماي روم" loading="lazy" width="400" height="400">
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-04.jpg','طقم غرفة نوم كلاسيك — موديل 04')"><img src="images/sets/set-04.jpg" alt="طقم غرفة نوم كلاسيك — موديل 04 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
 <div class="body">
-<h3>طقم مودرن متناسق — موديل 04</h3>
-<p>تنسيق مودرن يناسب الشقق والفلل الحديثة.</p>
-<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%3A%20%D8%B7%D9%82%D9%85%20%D9%85%D9%88%D8%AF%D8%B1%D9%86%20%D9%85%D8%AA%D9%86%D8%A7%D8%B3%D9%82%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2004" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+<h3>طقم غرفة نوم كلاسيك — موديل 04</h3>
+<p>تشطيب فاخر وخامات متينة للاستخدام اليومي.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2004" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div>
-</article>
-<article class="card">
-<img src="images/sets/set-05.jpg" alt="طقم كريمي ملكي — موديل 05 — ماي روم" loading="lazy" width="400" height="400">
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-05.jpg','طقم غرفة نوم بيج أنيق — موديل 05')"><img src="images/sets/set-05.jpg" alt="طقم غرفة نوم بيج أنيق — موديل 05 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
 <div class="body">
-<h3>طقم كريمي ملكي — موديل 05</h3>
-<p>غرفة متكاملة متناسقة الألوان والتصميم — جاهزة للتركيب.</p>
-<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%3A%20%D8%B7%D9%82%D9%85%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%85%D9%84%D9%83%D9%8A%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2005" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+<h3>طقم غرفة نوم بيج أنيق — موديل 05</h3>
+<p>ألوان هادئة تعطي إحساس بالاتساع والأناقة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D9%8A%D8%AC%20%D8%A3%D9%86%D9%8A%D9%82%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2005" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div>
-</article>
-<article class="card">
-<img src="images/sets/set-06.jpg" alt="طقم بيج أنيق — موديل 06 — ماي روم" loading="lazy" width="400" height="400">
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-06.jpg','طقم غرفة نوم كريمي ملكي — موديل 06')"><img src="images/sets/set-06.jpg" alt="طقم غرفة نوم كريمي ملكي — موديل 06 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
 <div class="body">
-<h3>طقم بيج أنيق — موديل 06</h3>
-<p>سرير مع كمدينو بتشطيب موحد لمظهر احترافي.</p>
-<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%3A%20%D8%B7%D9%82%D9%85%20%D8%A8%D9%8A%D8%AC%20%D8%A3%D9%86%D9%8A%D9%82%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2006" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+<h3>طقم غرفة نوم كريمي ملكي — موديل 06</h3>
+<p>طقم متكامل جاهز للتوصيل والتركيب — ضمان 5 سنوات.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%85%D9%84%D9%83%D9%8A%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2006" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div>
-</article>
-<article class="card">
-<img src="images/sets/set-07.jpg" alt="طقم غرفة نوم عصري — موديل 07 — ماي روم" loading="lazy" width="400" height="400">
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-07.jpg','طقم غرفة نوم رمادي عصري — موديل 07')"><img src="images/sets/set-07.jpg" alt="طقم غرفة نوم رمادي عصري — موديل 07 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
 <div class="body">
-<h3>طقم غرفة نوم عصري — موديل 07</h3>
-<p>طقم فاخر يشمل القطع الأساسية بغرفة النوم.</p>
-<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%B9%D8%B5%D8%B1%D9%8A%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2007" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+<h3>طقم غرفة نوم رمادي عصري — موديل 07</h3>
+<p>تصميم عصري يناسب الشقق والفلل الحديثة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B5%D8%B1%D9%8A%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2007" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div>
-</article>
-<article class="card">
-<img src="images/sets/set-08.jpg" alt="طقم فاخر بتشطيب راقٍ — موديل 08 — ماي روم" loading="lazy" width="400" height="400">
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-08.jpg','طقم غرفة نوم فاخر بالتفصيل — موديل 08')"><img src="images/sets/set-08.jpg" alt="طقم غرفة نوم فاخر بالتفصيل — موديل 08 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
 <div class="body">
-<h3>طقم فاخر بتشطيب راقٍ — موديل 08</h3>
-<p>تنسيق مودرن يناسب الشقق والفلل الحديثة.</p>
-<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%3A%20%D8%B7%D9%82%D9%85%20%D9%81%D8%A7%D8%AE%D8%B1%20%D8%A8%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D8%B1%D8%A7%D9%82%D9%8D%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2008" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+<h3>طقم غرفة نوم فاخر بالتفصيل — موديل 08</h3>
+<p>تجميعة متناسقة من السرير والدولاب والتسريحة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%81%D8%A7%D8%AE%D8%B1%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%B5%D9%8A%D9%84%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2008" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-09.jpg','طقم غرفة نوم كامل مع كمدينو — موديل 09')"><img src="images/sets/set-09.jpg" alt="طقم غرفة نوم كامل مع كمدينو — موديل 09 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم كامل مع كمدينو — موديل 09</h3>
+<p>تشطيب فاخر وخامات متينة للاستخدام اليومي.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D8%A7%D9%85%D9%84%20%D9%85%D8%B9%20%D9%83%D9%85%D8%AF%D9%8A%D9%86%D9%88%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2009" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-10.jpg','طقم غرفة نوم خشبي راقٍ — موديل 10')"><img src="images/sets/set-10.jpg" alt="طقم غرفة نوم خشبي راقٍ — موديل 10 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم خشبي راقٍ — موديل 10</h3>
+<p>ألوان هادئة تعطي إحساس بالاتساع والأناقة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%AE%D8%B4%D8%A8%D9%8A%20%D8%B1%D8%A7%D9%82%D9%8D%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2010" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-11.jpg','طقم غرفة نوم أبيض نظيف — موديل 11')"><img src="images/sets/set-11.jpg" alt="طقم غرفة نوم أبيض نظيف — موديل 11 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم أبيض نظيف — موديل 11</h3>
+<p>طقم متكامل جاهز للتوصيل والتركيب — ضمان 5 سنوات.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D9%86%D8%B8%D9%8A%D9%81%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2011" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-12.jpg','طقم غرفة نوم بواجهات زجاج — موديل 12')"><img src="images/sets/set-12.jpg" alt="طقم غرفة نوم بواجهات زجاج — موديل 12 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم بواجهات زجاج — موديل 12</h3>
+<p>تصميم عصري يناسب الشقق والفلل الحديثة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA%20%D8%B2%D8%AC%D8%A7%D8%AC%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2012" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-13.jpg','طقم غرفة نوم متكامل فاخر — موديل 13')"><img src="images/sets/set-13.jpg" alt="طقم غرفة نوم متكامل فاخر — موديل 13 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم متكامل فاخر — موديل 13</h3>
+<p>تجميعة متناسقة من السرير والدولاب والتسريحة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%20%D9%81%D8%A7%D8%AE%D8%B1%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2013" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-14.jpg','طقم غرفة نوم مودرن — موديل 14')"><img src="images/sets/set-14.jpg" alt="طقم غرفة نوم مودرن — موديل 14 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم مودرن — موديل 14</h3>
+<p>تشطيب فاخر وخامات متينة للاستخدام اليومي.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D9%88%D8%AF%D8%B1%D9%86%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2014" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-15.jpg','طقم سرير + دولاب + تسريحة — موديل 15')"><img src="images/sets/set-15.jpg" alt="طقم سرير + دولاب + تسريحة — موديل 15 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم سرير + دولاب + تسريحة — موديل 15</h3>
+<p>ألوان هادئة تعطي إحساس بالاتساع والأناقة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%B3%D8%B1%D9%8A%D8%B1%20%2B%20%D8%AF%D9%88%D9%84%D8%A7%D8%A8%20%2B%20%D8%AA%D8%B3%D8%B1%D9%8A%D8%AD%D8%A9%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2015" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-16.jpg','طقم غرفة نوم كلاسيك — موديل 16')"><img src="images/sets/set-16.jpg" alt="طقم غرفة نوم كلاسيك — موديل 16 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم كلاسيك — موديل 16</h3>
+<p>طقم متكامل جاهز للتوصيل والتركيب — ضمان 5 سنوات.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2016" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-17.jpg','طقم غرفة نوم بيج أنيق — موديل 17')"><img src="images/sets/set-17.jpg" alt="طقم غرفة نوم بيج أنيق — موديل 17 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم بيج أنيق — موديل 17</h3>
+<p>تصميم عصري يناسب الشقق والفلل الحديثة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D9%8A%D8%AC%20%D8%A3%D9%86%D9%8A%D9%82%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2017" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-18.jpg','طقم غرفة نوم كريمي ملكي — موديل 18')"><img src="images/sets/set-18.jpg" alt="طقم غرفة نوم كريمي ملكي — موديل 18 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم كريمي ملكي — موديل 18</h3>
+<p>تجميعة متناسقة من السرير والدولاب والتسريحة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%85%D9%84%D9%83%D9%8A%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2018" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-19.jpg','طقم غرفة نوم رمادي عصري — موديل 19')"><img src="images/sets/set-19.jpg" alt="طقم غرفة نوم رمادي عصري — موديل 19 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم رمادي عصري — موديل 19</h3>
+<p>تشطيب فاخر وخامات متينة للاستخدام اليومي.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B5%D8%B1%D9%8A%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2019" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-20.jpg','طقم غرفة نوم فاخر بالتفصيل — موديل 20')"><img src="images/sets/set-20.jpg" alt="طقم غرفة نوم فاخر بالتفصيل — موديل 20 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم فاخر بالتفصيل — موديل 20</h3>
+<p>ألوان هادئة تعطي إحساس بالاتساع والأناقة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%81%D8%A7%D8%AE%D8%B1%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%B5%D9%8A%D9%84%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2020" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-21.jpg','طقم غرفة نوم كامل مع كمدينو — موديل 21')"><img src="images/sets/set-21.jpg" alt="طقم غرفة نوم كامل مع كمدينو — موديل 21 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم كامل مع كمدينو — موديل 21</h3>
+<p>طقم متكامل جاهز للتوصيل والتركيب — ضمان 5 سنوات.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D8%A7%D9%85%D9%84%20%D9%85%D8%B9%20%D9%83%D9%85%D8%AF%D9%8A%D9%86%D9%88%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2021" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-22.jpg','طقم غرفة نوم خشبي راقٍ — موديل 22')"><img src="images/sets/set-22.jpg" alt="طقم غرفة نوم خشبي راقٍ — موديل 22 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم خشبي راقٍ — موديل 22</h3>
+<p>تصميم عصري يناسب الشقق والفلل الحديثة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%AE%D8%B4%D8%A8%D9%8A%20%D8%B1%D8%A7%D9%82%D9%8D%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2022" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-23.jpg','طقم غرفة نوم أبيض نظيف — موديل 23')"><img src="images/sets/set-23.jpg" alt="طقم غرفة نوم أبيض نظيف — موديل 23 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم أبيض نظيف — موديل 23</h3>
+<p>تجميعة متناسقة من السرير والدولاب والتسريحة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D9%86%D8%B8%D9%8A%D9%81%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2023" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-24.jpg','طقم غرفة نوم بواجهات زجاج — موديل 24')"><img src="images/sets/set-24.jpg" alt="طقم غرفة نوم بواجهات زجاج — موديل 24 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم بواجهات زجاج — موديل 24</h3>
+<p>تشطيب فاخر وخامات متينة للاستخدام اليومي.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA%20%D8%B2%D8%AC%D8%A7%D8%AC%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2024" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-25.jpg','طقم غرفة نوم متكامل فاخر — موديل 25')"><img src="images/sets/set-25.jpg" alt="طقم غرفة نوم متكامل فاخر — موديل 25 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم متكامل فاخر — موديل 25</h3>
+<p>ألوان هادئة تعطي إحساس بالاتساع والأناقة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%20%D9%81%D8%A7%D8%AE%D8%B1%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2025" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-26.jpg','طقم غرفة نوم مودرن — موديل 26')"><img src="images/sets/set-26.jpg" alt="طقم غرفة نوم مودرن — موديل 26 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم مودرن — موديل 26</h3>
+<p>طقم متكامل جاهز للتوصيل والتركيب — ضمان 5 سنوات.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D9%88%D8%AF%D8%B1%D9%86%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2026" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-27.jpg','طقم سرير + دولاب + تسريحة — موديل 27')"><img src="images/sets/set-27.jpg" alt="طقم سرير + دولاب + تسريحة — موديل 27 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم سرير + دولاب + تسريحة — موديل 27</h3>
+<p>تصميم عصري يناسب الشقق والفلل الحديثة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%B3%D8%B1%D9%8A%D8%B1%20%2B%20%D8%AF%D9%88%D9%84%D8%A7%D8%A8%20%2B%20%D8%AA%D8%B3%D8%B1%D9%8A%D8%AD%D8%A9%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2027" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-28.jpg','طقم غرفة نوم كلاسيك — موديل 28')"><img src="images/sets/set-28.jpg" alt="طقم غرفة نوم كلاسيك — موديل 28 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم كلاسيك — موديل 28</h3>
+<p>تجميعة متناسقة من السرير والدولاب والتسريحة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2028" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-29.jpg','طقم غرفة نوم بيج أنيق — موديل 29')"><img src="images/sets/set-29.jpg" alt="طقم غرفة نوم بيج أنيق — موديل 29 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم بيج أنيق — موديل 29</h3>
+<p>تشطيب فاخر وخامات متينة للاستخدام اليومي.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D9%8A%D8%AC%20%D8%A3%D9%86%D9%8A%D9%82%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2029" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-30.jpg','طقم غرفة نوم كريمي ملكي — موديل 30')"><img src="images/sets/set-30.jpg" alt="طقم غرفة نوم كريمي ملكي — موديل 30 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم كريمي ملكي — موديل 30</h3>
+<p>ألوان هادئة تعطي إحساس بالاتساع والأناقة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D8%B1%D9%8A%D9%85%D9%8A%20%D9%85%D9%84%D9%83%D9%8A%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2030" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-31.jpg','طقم غرفة نوم رمادي عصري — موديل 31')"><img src="images/sets/set-31.jpg" alt="طقم غرفة نوم رمادي عصري — موديل 31 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم رمادي عصري — موديل 31</h3>
+<p>طقم متكامل جاهز للتوصيل والتركيب — ضمان 5 سنوات.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B5%D8%B1%D9%8A%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2031" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-32.jpg','طقم غرفة نوم فاخر بالتفصيل — موديل 32')"><img src="images/sets/set-32.jpg" alt="طقم غرفة نوم فاخر بالتفصيل — موديل 32 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم فاخر بالتفصيل — موديل 32</h3>
+<p>تصميم عصري يناسب الشقق والفلل الحديثة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%81%D8%A7%D8%AE%D8%B1%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%B5%D9%8A%D9%84%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2032" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-33.jpg','طقم غرفة نوم كامل مع كمدينو — موديل 33')"><img src="images/sets/set-33.jpg" alt="طقم غرفة نوم كامل مع كمدينو — موديل 33 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم كامل مع كمدينو — موديل 33</h3>
+<p>تجميعة متناسقة من السرير والدولاب والتسريحة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D8%A7%D9%85%D9%84%20%D9%85%D8%B9%20%D9%83%D9%85%D8%AF%D9%8A%D9%86%D9%88%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2033" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-34.jpg','طقم غرفة نوم خشبي راقٍ — موديل 34')"><img src="images/sets/set-34.jpg" alt="طقم غرفة نوم خشبي راقٍ — موديل 34 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم خشبي راقٍ — موديل 34</h3>
+<p>تشطيب فاخر وخامات متينة للاستخدام اليومي.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%AE%D8%B4%D8%A8%D9%8A%20%D8%B1%D8%A7%D9%82%D9%8D%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2034" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-35.jpg','طقم غرفة نوم أبيض نظيف — موديل 35')"><img src="images/sets/set-35.jpg" alt="طقم غرفة نوم أبيض نظيف — موديل 35 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم أبيض نظيف — موديل 35</h3>
+<p>ألوان هادئة تعطي إحساس بالاتساع والأناقة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D9%86%D8%B8%D9%8A%D9%81%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2035" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-36.jpg','طقم غرفة نوم بواجهات زجاج — موديل 36')"><img src="images/sets/set-36.jpg" alt="طقم غرفة نوم بواجهات زجاج — موديل 36 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم بواجهات زجاج — موديل 36</h3>
+<p>طقم متكامل جاهز للتوصيل والتركيب — ضمان 5 سنوات.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D8%A8%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA%20%D8%B2%D8%AC%D8%A7%D8%AC%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2036" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-37.jpg','طقم غرفة نوم متكامل فاخر — موديل 37')"><img src="images/sets/set-37.jpg" alt="طقم غرفة نوم متكامل فاخر — موديل 37 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم متكامل فاخر — موديل 37</h3>
+<p>تصميم عصري يناسب الشقق والفلل الحديثة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%20%D9%81%D8%A7%D8%AE%D8%B1%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2037" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-38.jpg','طقم غرفة نوم مودرن — موديل 38')"><img src="images/sets/set-38.jpg" alt="طقم غرفة نوم مودرن — موديل 38 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم مودرن — موديل 38</h3>
+<p>تجميعة متناسقة من السرير والدولاب والتسريحة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D9%88%D8%AF%D8%B1%D9%86%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2038" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-39.jpg','طقم سرير + دولاب + تسريحة — موديل 39')"><img src="images/sets/set-39.jpg" alt="طقم سرير + دولاب + تسريحة — موديل 39 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم سرير + دولاب + تسريحة — موديل 39</h3>
+<p>تشطيب فاخر وخامات متينة للاستخدام اليومي.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%B3%D8%B1%D9%8A%D8%B1%20%2B%20%D8%AF%D9%88%D9%84%D8%A7%D8%A8%20%2B%20%D8%AA%D8%B3%D8%B1%D9%8A%D8%AD%D8%A9%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2039" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+</div>
+</article><article class="card">
+<div class="img-wrap" onclick="openLb('images/sets/set-40.jpg','طقم غرفة نوم كلاسيك — موديل 40')"><img src="images/sets/set-40.jpg" alt="طقم غرفة نوم كلاسيك — موديل 40 — أطقم ماي روم" loading="lazy" width="400" height="300"></div>
+<div class="body">
+<h3>طقم غرفة نوم كلاسيك — موديل 40</h3>
+<p>ألوان هادئة تعطي إحساس بالاتساع والأناقة.</p>
+<a class="btn wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%3A%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%E2%80%94%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%2040" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div>
 </article>
 </div>
@@ -126,8 +348,14 @@ footer a{margin:0 6px}
 <a href="warranty.html">الضمان</a>
 <br>ماي روم — شركة الغرفة الفاخرة للأثاث · 0558660352
 </footer>
-<a class="float-wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84" target="_blank" rel="noopener" aria-label="واتساب">
+<a class="float-wa" href="https://wa.me/966558660352?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%82%D9%85%20%D8%BA%D8%B1%D9%81%D8%A9%20%D9%86%D9%88%D9%85" target="_blank" rel="noopener" aria-label="واتساب">
 <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
+<div class="lb" id="lb" onclick="if(event.target===this)closeLb()"><button class="x" type="button" onclick="closeLb()" aria-label="إغلاق">×</button><img id="lbImg" src="" alt=""></div>
+<script>
+function openLb(src,alt){var lb=document.getElementById('lb');var img=document.getElementById('lbImg');img.src=src;img.alt=alt||'';lb.classList.add('open');document.body.style.overflow='hidden'}
+function closeLb(){document.getElementById('lb').classList.remove('open');document.body.style.overflow='';document.getElementById('lbImg').src=''}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb()});
+</script>
 </body>
 </html>
